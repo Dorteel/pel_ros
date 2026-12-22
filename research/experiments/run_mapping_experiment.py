@@ -14,7 +14,6 @@ from __future__ import annotations
 import argparse
 import dataclasses
 import json
-import random
 import sys
 import time
 from pathlib import Path
@@ -22,13 +21,12 @@ from pathlib import Path
 RESEARCH = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RESEARCH))
 
-from pel.evaluation import first_hit_rank                     # noqa: E402
-from pel.knowledge_graphs import KNOWLEDGE_GRAPHS, QUERY_TYPES  # noqa: E402
-from pel.mapping import (DEFAULT_RESULT_LIMIT, PROCESSES, KnowledgeGraphAccess,  # noqa: E402
-                         map_labels)
+from pel.experiment import reproduce_experiment, select_entries  # noqa: E402
+from nltk.corpus import wordnet                              # noqa: E402
+from pel.provenance import execution_metadata                     # noqa: E402
+from pel.knowledge_graphs import KNOWLEDGE_GRAPHS  # noqa: E402
+from pel.mapping import (DEFAULT_RESULT_LIMIT, KnowledgeGraphAccess)  # noqa: E402
 from pel.sparql_client import CachedSparqlClient               # noqa: E402
-
-STORED_TOP_K = 10
 
 
 def load_entries(dataset: str, max_entries: int | None = None, seed: int = 0,
@@ -39,13 +37,7 @@ def load_entries(dataset: str, max_entries: int | None = None, seed: int = 0,
     too slow for the whole sample; the subset is nested in the sample)."""
     path = RESEARCH / "data" / "ground_truth" / f"{dataset}.json"
     entries = json.loads(path.read_text())["entries"]
-    if max_entries is not None and max_entries < len(entries):
-        chosen = sorted(random.Random(seed).sample(range(len(entries)), max_entries))
-        entries = [entries[index] for index in chosen]
-    if subset_size is not None and subset_size < len(entries):
-        chosen = sorted(random.Random(seed + 1000).sample(range(len(entries)), subset_size))
-        entries = [entries[index] for index in chosen]
-    return entries
+    return select_entries(entries, max_entries, seed, subset_size)
 
 
 def main() -> None:
@@ -61,48 +53,41 @@ def main() -> None:
     parser.add_argument("--label-case", choices=["as_is", "capitalize"], default=None,
                         help="override the graph's label casing (sensitivity analysis)")
     parser.add_argument("--offline", action="store_true", help="use cached responses only")
-    parser.add_argument("--output-dir", default=str(RESEARCH / "experiments" / "results" / "reproduction"))
+    parser.add_argument("--output-dir", default=str(RESEARCH / "runs" / "mapping"))
+    parser.add_argument("--cache-dir", type=Path, default=RESEARCH / "data" / "cache")
     args = parser.parse_args()
 
+    if args.result_limit <= 0:
+        parser.error("--result-limit must be positive")
     kg = KNOWLEDGE_GRAPHS[args.kg]
     if args.label_case:
         kg = dataclasses.replace(kg, label_case=args.label_case)
-    client = CachedSparqlClient(RESEARCH / "data" / "cache" / f"{kg.name}.sqlite",
+    client = CachedSparqlClient(args.cache_dir / f"{kg.name}.sqlite",
                                 offline=args.offline)
     access = KnowledgeGraphAccess(kg, client, args.result_limit)
     entries = load_entries(args.dataset, args.max_entries, args.seed, args.subset_size)
-    labels = sorted({entry["label"] for entry in entries})
-    conditions = [(query_type, process) for query_type in QUERY_TYPES for process in PROCESSES]
-
-    started = time.time()
-    rankings = map_labels(labels, access, conditions, progress=lambda done, total: print(
-        f"[{args.dataset}/{kg.name}] {done}/{total} labels, {time.time() - started:.0f}s, "
+    started = time.monotonic()
+    result = reproduce_experiment(entries, access, progress=lambda done, total: print(
+        f"[{args.dataset}/{kg.name}] {done}/{total} labels, {time.monotonic() - started:.0f}s, "
         f"{len(access.failures)} failed queries", flush=True))
-
-    records = []
-    for entry in entries:
-        truth = set(entry["ground_truth"][kg.name])
-        per_condition = rankings[entry["label"]]
-        records.append({
-            "label": entry["label"], "synset": entry["synset"], "ground_truth": sorted(truth),
-            "first_hit_rank": {name: first_hit_rank(ranking, truth)
-                               for name, ranking in per_condition.items()},
-            "returned": {name: len(ranking) for name, ranking in per_condition.items()},
-            "top": {name: ranking[:STORED_TOP_K] for name, ranking in per_condition.items()},
-        })
-    reasons: dict[str, int] = {}
-    for _, reason in access.failures:
-        reasons[reason] = reasons.get(reason, 0) + 1
+    metadata = execution_metadata(RESEARCH.parent, [
+        RESEARCH / "data" / "ground_truth" / f"{args.dataset}.json"])
+    metadata.update({"mode": "cached_replay" if args.offline else "live_with_cache",
+                     "elapsed_seconds": time.monotonic() - started,
+                     "scoring_wordnet_version": wordnet.get_version()})
     output = {"dataset": args.dataset, "knowledge_graph": kg.name, "endpoint": kg.endpoint,
               "result_limit": args.result_limit, "max_entries": args.max_entries,
               "seed": args.seed, "subset_size": args.subset_size, "label_case": kg.label_case,
-              "entries": len(records), "unique_labels": len(labels),
-              "failed_queries": reasons, "records": records}
+              "metadata": metadata, **result}
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{args.dataset}_{kg.name}.json"
-    out_path.write_text(json.dumps(output, ensure_ascii=False))
-    print(f"wrote {out_path}; failed queries: {reasons or 'none'}")
+    temporary = out_path.with_suffix(".json.tmp")
+    temporary.write_text(json.dumps(output, ensure_ascii=False))
+    temporary.replace(out_path)
+    print(f"wrote {out_path}; failed queries: {result['failed_queries'] or 'none'}")
+    if not result["complete"]:
+        raise SystemExit(2)
 
 
 if __name__ == "__main__":

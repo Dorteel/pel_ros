@@ -1,0 +1,57 @@
+{
+  "runs": {
+    "coco_wikidata": {
+      "entries": 80,
+      "errors": []
+    },
+    "coco_dbpedia": {
+      "entries": 80,
+      "errors": []
+    },
+    "coco_yago": {
+      "entries": 80,
+      "errors": []
+    },
+    "visual_genome_wikidata": {
+      "entries": 600,
+      "errors": []
+    },
+    "visual_genome_dbpedia": {
+      "entries": 150,
+      "errors": []
+    },
+    "visual_genome_yago": {
+      "entries": 600,
+      "errors": []
+    }
+  },
+  "errors": [],
+  "metadata": {
+    "host_timestamp_utc": "2026-12-22T06:28:12.356838+00:00",
+    "git_revision": "374601a9f6302efbfea99b0c2d46e33241be880f",
+    "git_dirty": true,
+    "python": "3.12.3",
+    "system": "Linux",
+    "machine": "x86_64",
+    "cpu_count": 16,
+    "packages": {
+      "nltk": "3.10.4",
+      "requests": "2.31.0",
+      "numpy": "1.26.4",
+      "scipy": "1.11.4",
+      "matplotlib": "3.6.3",
+      "pytest": "7.4.4"
+    },
+    "inputs_sha256": {
+      "research/data/ground_truth/coco.json": "f4c88fc7df5051b5be0ec0649ba163d42b42aa33d57b9b5bf74dff8a1e26f9cd",
+      "research/runs/recorded/coco_wikidata.json": "4f858ae30140e9c42ad17db2f2474e63d602f749253e0db2d12cd42b035ce19a",
+      "research/runs/recorded/coco_dbpedia.json": "863a34ea3bf9b45460d1f2c7ee3b29b0e24295cefac1a3c6d4b6e87bf9a82ed4",
+      "research/runs/recorded/coco_yago.json": "f7c551edd9e1db108f9a99e31ec4e4e157ab46c5cad8e354d9034a9d958f2db3",
+      "research/data/ground_truth/visual_genome.json": "4087a5a5a40e137a6088a52233134c9b33f720b94741fbfd1f57571df3139139",
+      "research/runs/recorded/visual_genome_wikidata.json": "b492c3719fe335c7fe6a8fafed612cbe7b21315b2919c3b03a6ed3067d78fe87",
+      "research/runs/recorded/visual_genome_dbpedia.json": "804e9ce545bf345e3977a5bc18e794aa217e3517062c456b26026d6ddf03890a",
+      "research/runs/recorded/visual_genome_yago.json": "5a0f2a3c7a12cfabe068bd6d45f1bcd950402623456361be97731594f72cf600"
+    }
+  },
+  "valid": true
+}

@@ -6,6 +6,7 @@ Writes  research/experiments/figures/reproduction/*.png|svg
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -182,6 +183,12 @@ def figure_mechanisms():
 
 
 def main() -> None:
+    global RESULTS, FIGURES
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--results-dir", type=Path, default=RESULTS)
+    parser.add_argument("--figures-dir", type=Path, default=FIGURES)
+    args = parser.parse_args()
+    RESULTS, FIGURES = args.results_dir, args.figures_dir
     summary = json.loads((RESULTS / "summary.json").read_text())
     paper = json.loads((RESEARCH / "experiments" / "paper_table1.json").read_text())
     figure_hit1_by_condition(summary, paper)

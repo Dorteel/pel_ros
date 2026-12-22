@@ -1,0 +1,13 @@
+{
+  "description": "Partial Table 1 reproduction; all 4 query types and 3 processes",
+  "seed": 0,
+  "result_limit": 50,
+  "runs": [
+    {"dataset": "coco", "kg": "wikidata"},
+    {"dataset": "coco", "kg": "dbpedia"},
+    {"dataset": "coco", "kg": "yago"},
+    {"dataset": "visual_genome", "kg": "wikidata", "max_entries": 600},
+    {"dataset": "visual_genome", "kg": "dbpedia", "max_entries": 600, "subset_size": 150},
+    {"dataset": "visual_genome", "kg": "yago", "max_entries": 600}
+  ]
+}

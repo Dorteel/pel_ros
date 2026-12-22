@@ -19,8 +19,9 @@ def select_candidate_names(label: str) -> list[tuple[float, str]]:
 
     Returns ``[(similarity, name), ...]`` sorted by decreasing similarity
     (ties keep WordNet order).  If WordNet does not know the label, the label
-    itself is the only name (Algorithm 1, lines 4-6).  The label is always
-    present with similarity 1, because it is a lemma of its own synsets.
+    itself is the only name (Algorithm 1, lines 4-6). Morphological lookup
+    can resolve an inflected label ("skis") without returning that exact label
+    among the lemmas. Do not equate the first expanded name with the raw label.
     """
     synsets = get_synsets(label)                                   # line 2
     if not synsets:                                                # lines 4-6

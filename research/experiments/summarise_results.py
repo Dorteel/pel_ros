@@ -15,6 +15,7 @@ RESEARCH = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RESEARCH))
 
 from pel.evaluation import hit_at_k, wilson_interval   # noqa: E402
+from pel.result_integrity import validate_run         # noqa: E402
 
 KGS = ("wikidata", "dbpedia", "yago")
 DATASETS = ("coco", "visual_genome")
@@ -29,6 +30,9 @@ def summarise(results_dir: Path) -> dict:
             if not path.exists():
                 continue
             run = json.loads(path.read_text())
+            errors = validate_run(run)
+            if errors:
+                raise ValueError(f"{path}: invalid experiment: {errors[:3]}")
             records = run["records"]
             for condition in records[0]["first_hit_rank"]:
                 ranks = [record["first_hit_rank"][condition] for record in records]

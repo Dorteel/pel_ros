@@ -6,10 +6,16 @@
 # excluded from colcon by research/COLCON_IGNORE.
 set -euo pipefail
 cd "$(dirname "$0")"
+case "${1:-}" in
+  ""|--all) ;;
+  *) echo "Usage: ./test.sh [--all]" >&2; exit 2 ;;
+esac
 PYTHON="${PYTHON:-.venv/bin/python}"
 [ -x "$PYTHON" ] || PYTHON=python3
+export NLTK_DATA="$PWD/research/data/nltk${NLTK_DATA:+:$NLTK_DATA}"
 PYTHONPATH=research "$PYTHON" -m pytest research/tests -q
 if [ "${1:-}" = "--all" ]; then
+  "$PYTHON" research/experiments/audit_results.py
   "$PYTHON" research/experiments/summarise_results.py > /dev/null
   echo "summary tables regenerated from stored results"
 fi
