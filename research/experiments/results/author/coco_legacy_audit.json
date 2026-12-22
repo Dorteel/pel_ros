@@ -1,0 +1,178 @@
+{
+  "kind": "legacy query-only author artifact; incomplete Table 1 coverage",
+  "source_commit": "b57cba56cec75a7f2416ee9e4a91fa3170c38821",
+  "source_path": "descriptors/results.csv",
+  "entries": 80,
+  "comparable_cells": 24,
+  "rounded_matches": 17,
+  "cells": {
+    "naive-wikidata-hit@1-id": {
+      "n": 80,
+      "hits": 6,
+      "value": 0.075,
+      "published": 0.08,
+      "matches": false
+    },
+    "naive-wikidata-hit@5-id": {
+      "n": 80,
+      "hits": 15,
+      "value": 0.1875,
+      "published": 0.4,
+      "matches": false
+    },
+    "naive-dbpedia-hit@1-id": {
+      "n": 80,
+      "hits": 15,
+      "value": 0.1875,
+      "published": 0.19,
+      "matches": true
+    },
+    "naive-dbpedia-hit@5-id": {
+      "n": 80,
+      "hits": 32,
+      "value": 0.4,
+      "published": 0.48,
+      "matches": false
+    },
+    "naive-yago-hit@1-id": {
+      "n": 80,
+      "hits": 39,
+      "value": 0.4875,
+      "published": 0.49,
+      "matches": true
+    },
+    "naive-yago-hit@5-id": {
+      "n": 80,
+      "hits": 47,
+      "value": 0.5875,
+      "published": 0.7,
+      "matches": false
+    },
+    "naivelinkout-wikidata-hit@1-id": {
+      "n": 80,
+      "hits": 47,
+      "value": 0.5875,
+      "published": 0.59,
+      "matches": true
+    },
+    "naivelinkout-wikidata-hit@5-id": {
+      "n": 80,
+      "hits": 75,
+      "value": 0.9375,
+      "published": 0.94,
+      "matches": true
+    },
+    "naivelinkout-dbpedia-hit@1-id": {
+      "n": 80,
+      "hits": 19,
+      "value": 0.2375,
+      "published": 0.24,
+      "matches": true
+    },
+    "naivelinkout-dbpedia-hit@5-id": {
+      "n": 80,
+      "hits": 52,
+      "value": 0.65,
+      "published": 0.75,
+      "matches": false
+    },
+    "naivelinkout-yago-hit@1-id": {
+      "n": 80,
+      "hits": 57,
+      "value": 0.7125,
+      "published": 0.71,
+      "matches": true
+    },
+    "naivelinkout-yago-hit@5-id": {
+      "n": 80,
+      "hits": 62,
+      "value": 0.775,
+      "published": 0.78,
+      "matches": true
+    },
+    "label-wikidata-hit@1-id": {
+      "n": 80,
+      "hits": 40,
+      "value": 0.5,
+      "published": 0.5,
+      "matches": true
+    },
+    "label-wikidata-hit@5-id": {
+      "n": 80,
+      "hits": 56,
+      "value": 0.7,
+      "published": 0.65,
+      "matches": false
+    },
+    "label-dbpedia-hit@1-id": {
+      "n": 80,
+      "hits": 54,
+      "value": 0.675,
+      "published": 0.68,
+      "matches": true
+    },
+    "label-dbpedia-hit@5-id": {
+      "n": 80,
+      "hits": 67,
+      "value": 0.8375,
+      "published": 0.84,
+      "matches": true
+    },
+    "label-yago-hit@1-id": {
+      "n": 80,
+      "hits": 32,
+      "value": 0.4,
+      "published": 0.4,
+      "matches": true
+    },
+    "label-yago-hit@5-id": {
+      "n": 80,
+      "hits": 46,
+      "value": 0.575,
+      "published": 0.65,
+      "matches": false
+    },
+    "labellinkout-wikidata-hit@1-id": {
+      "n": 80,
+      "hits": 41,
+      "value": 0.5125,
+      "published": 0.51,
+      "matches": true
+    },
+    "labellinkout-wikidata-hit@5-id": {
+      "n": 80,
+      "hits": 64,
+      "value": 0.8,
+      "published": 0.8,
+      "matches": true
+    },
+    "labellinkout-dbpedia-hit@1-id": {
+      "n": 80,
+      "hits": 67,
+      "value": 0.8375,
+      "published": 0.84,
+      "matches": true
+    },
+    "labellinkout-dbpedia-hit@5-id": {
+      "n": 80,
+      "hits": 67,
+      "value": 0.8375,
+      "published": 0.84,
+      "matches": true
+    },
+    "labellinkout-yago-hit@1-id": {
+      "n": 80,
+      "hits": 51,
+      "value": 0.6375,
+      "published": 0.64,
+      "matches": true
+    },
+    "labellinkout-yago-hit@5-id": {
+      "n": 80,
+      "hits": 52,
+      "value": 0.65,
+      "published": 0.65,
+      "matches": true
+    }
+  }
+}

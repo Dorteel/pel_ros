@@ -62,6 +62,10 @@ def main():
     results.mkdir(parents=True, exist_ok=True)
     payload = compact_hits(read_csv(sources['results']))
     (results / 'visual_genome_hits.csv.gz').write_bytes(gzip.compress(payload, mtime=0))
+    legacy_coco = args.source_dir / 'descriptors/results.csv'
+    if legacy_coco.exists():
+        sources['legacy_coco'] = legacy_coco
+        (results / 'coco_query_only_legacy.csv.gz').write_bytes(gzip.compress(legacy_coco.read_bytes(), mtime=0))
     manifest = {'repository': 'https://github.com/Dorteel/pel', 'commit': AUTHOR_COMMIT,
                 'access': 'authorized private GitHub connector, 2026-12-22',
                 'kind': 'author measurements, not newly measured predictions',

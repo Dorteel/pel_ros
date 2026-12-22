@@ -95,3 +95,11 @@ The observed seed probe confirms that `orange` itself disappears from the
 author's first five candidates under seeds 0 and 1, but is present under seed 2.
 Re-run with `research/experiments/probe_author_determinism.py --source-file
 /path/to/pel.py`; this needs WordNet 3.1 and the authorized source snapshot.
+
+## Partial COCO artifact
+
+`descriptors/results.csv` contains 80 original query-only observations at
+hit@1/5/10. Of its 24 cells comparable to Table 1 (fq, hit@1/5), **17 match**
+after rounding. It lacks fc/fd and hit@3, so it cannot reproduce the full COCO
+table. The older evidence is preserved as `coco_query_only_legacy.csv.gz`; run
+`python3 research/experiments/evaluate_author_coco.py` to inspect all differences.
