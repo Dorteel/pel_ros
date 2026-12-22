@@ -1,5 +1,10 @@
 # Reproduction specification — Perceived-Entity Linking
 
+> Historical reconstruction: original source and truth were recovered through
+> authorized GitHub access on 2026-12-22. See [author_source_audit.md](author_source_audit.md)
+> for material algorithm differences and direct recovery of published VG aggregates.
+
+
 **Paper.** M. Adamik, R. Pernisch, I. Tiddi, S. Schlobach: *Advancing Robotic
 Perception with Perceived-Entity Linking.* ISWC 2024, LNCS 15232, pp. 192–209.
 doi:10.1007/978-3-031-77850-6_11.

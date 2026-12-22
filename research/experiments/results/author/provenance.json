@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/Dorteel/pel",
+  "commit": "b57cba56cec75a7f2416ee9e4a91fa3170c38821",
+  "access": "authorized private GitHub connector, 2026-12-22",
+  "kind": "author measurements, not newly measured predictions",
+  "sources_sha256": {
+    "data/mscoco-groundtruth.csv": "fcef17bc875b45c8f4c3c998d583a1db0b0a349f17c33d0f5ab98469937baa55",
+    "data/vg_wd_yago_dbpedia_name.csv": "7d6c430ffa49ee463554d98b0f9f2d36395de348acfe006724a51e979fea9768",
+    "data/results/vg_final_results.csv": "a9f5a1f34f9208cf23afd57f194046f7b9a1051c3b0087454bcbf1eebb83aca2"
+  },
+  "conversion": "CSV truth to JSON sets; lowercase hit flags; unused blank columns omitted"
+}

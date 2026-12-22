@@ -41,3 +41,12 @@ behavior, stable ties or cached-timeout policy merely to improve agreement.
 Document them and investigate alternatives on the improvements branch. A query
 with a cached error still causes failure until deliberately reacquired; reruns
 alone do not clear cached errors.
+
+## Author source discovered after reconstruction verification
+
+Use authorized connected GitHub access where public browsing fails. Preserve
+a separate author-artifact track; do not rewrite historical reconstruction or
+pretend its cached exactness establishes source equivalence. Record all 108 VG
+aggregates with observed denominators. Missing source flags must never become
+false or disappear without coverage disclosure. Original source semantics and
+bugs require a separate profile; no original Python hash seed is known.

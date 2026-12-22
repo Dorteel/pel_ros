@@ -1,7 +1,14 @@
 # Prioritized remaining work
 
-- P0: recover authors' original SPARQL and truth if their repository becomes
-  accessible; avoid attributing every mismatch to graph drift.
+- P0 done: original source, original 80/2,399-entry truth and final VG results
+  recovered from private Dorteel/pel via authorized connector. Source audit is
+  in research/reproduction/author_source_audit.md.
+- P1/P3: implement a separately named source-compatible execution profile,
+  preserving WordNet31 noun lookup, top-5 hash-dependent expansion, query limits,
+  UNION casing, duplicate rows, first-sense scoring and source sort semantics.
+  Record Python hash seed and tie behavior; do not silently replace old results.
+- P4: trace the missing 2,339/2,340 L_links observations in the final author CSV;
+  recover the COCO result file and identify the exact run producing each table.
 - P1 done: strict cache replay and isolated dependency/test checks pass. Preserve
   this exact regression gate rather than loosening acceptance tolerances.
 - P2: maintain the narrative experiment, component contracts and traceability.

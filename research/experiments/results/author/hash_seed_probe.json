@@ -1,0 +1,188 @@
+{
+  "source_sha256": "63fb299032b66b809ac8eb57b3982d38777150f320e7b945cb7ee39d8beed9f7",
+  "source_commit": "b57cba56cec75a7f2416ee9e4a91fa3170c38821",
+  "function": "pel.py::select_candidates",
+  "candidate_limit": 5,
+  "observed": {
+    "0": {
+      "orange": [
+        [
+          "Orange",
+          1
+        ],
+        [
+          "orangeness",
+          4
+        ],
+        [
+          "orange_tree",
+          5
+        ],
+        [
+          "orange tree",
+          5
+        ],
+        [
+          "Orange River",
+          7
+        ]
+      ],
+      "couch": [
+        [
+          "couch",
+          0
+        ],
+        [
+          "sofa",
+          4
+        ],
+        [
+          "lounge",
+          4
+        ]
+      ],
+      "sports ball": [
+        [
+          "musket ball",
+          6
+        ],
+        [
+          "Lucille Ball",
+          8
+        ],
+        [
+          "orchis",
+          9
+        ],
+        [
+          "baseball game",
+          10
+        ],
+        [
+          "clump",
+          11
+        ]
+      ]
+    },
+    "1": {
+      "orange": [
+        [
+          "Orange",
+          1
+        ],
+        [
+          "orangeness",
+          4
+        ],
+        [
+          "orange tree",
+          5
+        ],
+        [
+          "Orange River",
+          7
+        ],
+        [
+          "Orange_River",
+          7
+        ]
+      ],
+      "couch": [
+        [
+          "couch",
+          0
+        ],
+        [
+          "sofa",
+          4
+        ],
+        [
+          "lounge",
+          4
+        ]
+      ],
+      "sports ball": [
+        [
+          "musket ball",
+          6
+        ],
+        [
+          "musket_ball",
+          7
+        ],
+        [
+          "Lucille_Ball",
+          9
+        ],
+        [
+          "clod",
+          10
+        ],
+        [
+          "baseball_game",
+          11
+        ]
+      ]
+    },
+    "2": {
+      "orange": [
+        [
+          "orange",
+          0
+        ],
+        [
+          "Orange",
+          1
+        ],
+        [
+          "orangeness",
+          4
+        ],
+        [
+          "orange tree",
+          5
+        ],
+        [
+          "Orange River",
+          7
+        ]
+      ],
+      "couch": [
+        [
+          "couch",
+          0
+        ],
+        [
+          "sofa",
+          4
+        ],
+        [
+          "lounge",
+          4
+        ]
+      ],
+      "sports ball": [
+        [
+          "musket_ball",
+          7
+        ],
+        [
+          "Ball",
+          8
+        ],
+        [
+          "baseball game",
+          10
+        ],
+        [
+          "chunk",
+          11
+        ],
+        [
+          "clump",
+          11
+        ]
+      ]
+    }
+  }
+}

@@ -82,3 +82,6 @@ research/data/cache/
 # New executions never overwrite historical measurements by default.
 research/runs/
 research/data/nltk/
+
+# Authorized private author-source snapshot; local research only.
+research/data/author_source/

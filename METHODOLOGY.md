@@ -38,3 +38,13 @@ Exact replay against cached responses tests implementation preservation; it does
 not recover a missing historical graph snapshot. Wilson intervals describe this
 sample, not changes caused by graph drift or curation. The published table's two
 non-monotone hit@k rows are preserved rather than silently corrected.
+
+## Author artifact track (recovered after baseline verification)
+
+Original §5.1 truth → `data/author_ground_truth/*.json`; Table 1 VG flags →
+`experiments/results/author/visual_genome_hits.csv.gz`; aggregation →
+`experiments/evaluate_author_results.py::evaluate`; tests →
+`tests/test_author_artifacts.py`; evidence → `results/author/table_audit.json`.
+These preserve author measurements, not new predictions. Missing flags remain
+missing and denominators are explicit. Source differences are enumerated in
+`reproduction/author_source_audit.md`, superseding unavailable-source assumptions.

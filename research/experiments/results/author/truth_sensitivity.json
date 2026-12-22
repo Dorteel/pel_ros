@@ -1,0 +1,1256 @@
+{
+  "coco": {
+    "wikidata": {
+      "matching_rule": "label",
+      "paired_entries": 79,
+      "historical_entries": 80,
+      "truth_set_changes": 7,
+      "changed_labels": [
+        "person",
+        "cow",
+        "bear",
+        "giraffe",
+        "orange",
+        "potted plant",
+        "dining table"
+      ],
+      "metrics": {
+        "S|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.0379746835443038,
+            "author_truth": 0.0379746835443038
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.11392405063291139,
+            "author_truth": 0.11392405063291139
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.1518987341772152,
+            "author_truth": 0.1518987341772152
+          }
+        },
+        "S|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.0379746835443038,
+            "author_truth": 0.0379746835443038
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.11392405063291139,
+            "author_truth": 0.11392405063291139
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.1518987341772152,
+            "author_truth": 0.1518987341772152
+          }
+        },
+        "S|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.31645569620253167,
+            "author_truth": 0.3037974683544304
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.46835443037974683,
+            "author_truth": 0.45569620253164556
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5569620253164557,
+            "author_truth": 0.5443037974683544
+          }
+        },
+        "S_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.8860759493670886,
+            "author_truth": 0.8227848101265823
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.9367088607594937,
+            "author_truth": 0.8987341772151899
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.9367088607594937,
+            "author_truth": 0.9113924050632911
+          }
+        },
+        "S_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.6455696202531646,
+            "author_truth": 0.6075949367088608
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.8987341772151899,
+            "author_truth": 0.8734177215189873
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.9367088607594937,
+            "author_truth": 0.9113924050632911
+          }
+        },
+        "S_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.35443037974683544,
+            "author_truth": 0.34177215189873417
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5063291139240507
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6075949367088608,
+            "author_truth": 0.5949367088607594
+          }
+        },
+        "L|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.3924050632911392,
+            "author_truth": 0.379746835443038
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.6075949367088608,
+            "author_truth": 0.6075949367088608
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6835443037974683,
+            "author_truth": 0.6708860759493671
+          }
+        },
+        "L|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.4430379746835443,
+            "author_truth": 0.43037974683544306
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.6708860759493671,
+            "author_truth": 0.6708860759493671
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7721518987341772,
+            "author_truth": 0.759493670886076
+          }
+        },
+        "L|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.5063291139240507,
+            "author_truth": 0.5063291139240507
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7215189873417721,
+            "author_truth": 0.7088607594936709
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7848101265822784
+          }
+        },
+        "L_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7848101265822784
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.810126582278481,
+            "author_truth": 0.7974683544303798
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.810126582278481,
+            "author_truth": 0.7974683544303798
+          }
+        },
+        "L_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.759493670886076,
+            "author_truth": 0.7468354430379747
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.8860759493670886,
+            "author_truth": 0.8734177215189873
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8860759493670886,
+            "author_truth": 0.8734177215189873
+          }
+        },
+        "L_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5189873417721519
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7215189873417721,
+            "author_truth": 0.7088607594936709
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7848101265822784
+          }
+        }
+      }
+    },
+    "dbpedia": {
+      "matching_rule": "label",
+      "paired_entries": 79,
+      "historical_entries": 80,
+      "truth_set_changes": 10,
+      "changed_labels": [
+        "person",
+        "car",
+        "horse",
+        "cow",
+        "zebra",
+        "giraffe",
+        "tennis racket",
+        "carrot",
+        "potted plant",
+        "dining table"
+      ],
+      "metrics": {
+        "S|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.26582278481012656,
+            "author_truth": 0.26582278481012656
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5063291139240507,
+            "author_truth": 0.4936708860759494
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.620253164556962,
+            "author_truth": 0.620253164556962
+          }
+        },
+        "S|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.2911392405063291,
+            "author_truth": 0.27848101265822783
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5316455696202531,
+            "author_truth": 0.5063291139240507
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6582278481012658,
+            "author_truth": 0.6455696202531646
+          }
+        },
+        "S|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.31645569620253167,
+            "author_truth": 0.3037974683544304
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.4810126582278481,
+            "author_truth": 0.46835443037974683
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5316455696202531,
+            "author_truth": 0.5189873417721519
+          }
+        },
+        "S_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.21518987341772153,
+            "author_truth": 0.20253164556962025
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.4430379746835443,
+            "author_truth": 0.43037974683544306
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5569620253164557,
+            "author_truth": 0.5443037974683544
+          }
+        },
+        "S_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.1518987341772152,
+            "author_truth": 0.13924050632911392
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.26582278481012656,
+            "author_truth": 0.25316455696202533
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.3670886075949367,
+            "author_truth": 0.35443037974683544
+          }
+        },
+        "S_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.26582278481012656,
+            "author_truth": 0.25316455696202533
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.34177215189873417,
+            "author_truth": 0.3291139240506329
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.4177215189873418,
+            "author_truth": 0.4050632911392405
+          }
+        },
+        "L|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.7848101265822784,
+            "author_truth": 0.7848101265822784
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7974683544303798
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7974683544303798
+          }
+        },
+        "L|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.8354430379746836,
+            "author_truth": 0.8227848101265823
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.8987341772151899,
+            "author_truth": 0.8860759493670886
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8987341772151899,
+            "author_truth": 0.8860759493670886
+          }
+        },
+        "L|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.810126582278481,
+            "author_truth": 0.7974683544303798
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.8734177215189873,
+            "author_truth": 0.8607594936708861
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8987341772151899,
+            "author_truth": 0.8860759493670886
+          }
+        },
+        "L_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7974683544303798
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7974683544303798
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7974683544303798,
+            "author_truth": 0.7974683544303798
+          }
+        },
+        "L_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.6708860759493671,
+            "author_truth": 0.6582278481012658
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.8607594936708861,
+            "author_truth": 0.8481012658227848
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8987341772151899,
+            "author_truth": 0.8860759493670886
+          }
+        },
+        "L_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.6455696202531646,
+            "author_truth": 0.6329113924050633
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.8734177215189873,
+            "author_truth": 0.8607594936708861
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8987341772151899,
+            "author_truth": 0.8860759493670886
+          }
+        }
+      }
+    },
+    "yago": {
+      "matching_rule": "label",
+      "paired_entries": 79,
+      "historical_entries": 80,
+      "truth_set_changes": 22,
+      "changed_labels": [
+        "person",
+        "car",
+        "motorcycle",
+        "bus",
+        "train",
+        "stop sign",
+        "bench",
+        "dog",
+        "horse",
+        "sheep",
+        "cow",
+        "elephant",
+        "giraffe",
+        "baseball bat",
+        "surfboard",
+        "orange",
+        "hot dog",
+        "potted plant",
+        "cell phone",
+        "oven",
+        "book",
+        "toothbrush"
+      ],
+      "metrics": {
+        "S|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.31645569620253167,
+            "author_truth": 0.27848101265822783
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.4936708860759494,
+            "author_truth": 0.4810126582278481
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5063291139240507
+          }
+        },
+        "S|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.3291139240506329,
+            "author_truth": 0.2911392405063291
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5063291139240507
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.569620253164557,
+            "author_truth": 0.5569620253164557
+          }
+        },
+        "S|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.11392405063291139,
+            "author_truth": 0.11392405063291139
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.27848101265822783,
+            "author_truth": 0.31645569620253167
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.31645569620253167,
+            "author_truth": 0.35443037974683544
+          }
+        },
+        "S_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.4810126582278481
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.4936708860759494
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.4936708860759494
+          }
+        },
+        "S_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.4936708860759494,
+            "author_truth": 0.46835443037974683
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5822784810126582,
+            "author_truth": 0.5569620253164557
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5949367088607594,
+            "author_truth": 0.569620253164557
+          }
+        },
+        "S_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.11392405063291139,
+            "author_truth": 0.11392405063291139
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.2911392405063291,
+            "author_truth": 0.31645569620253167
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.3291139240506329,
+            "author_truth": 0.3670886075949367
+          }
+        },
+        "L|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5189873417721519
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5189873417721519
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5189873417721519
+          }
+        },
+        "L|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.5443037974683544,
+            "author_truth": 0.5443037974683544
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5443037974683544,
+            "author_truth": 0.5443037974683544
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.569620253164557,
+            "author_truth": 0.569620253164557
+          }
+        },
+        "L|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.11392405063291139,
+            "author_truth": 0.12658227848101267
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.34177215189873417,
+            "author_truth": 0.35443037974683544
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.35443037974683544,
+            "author_truth": 0.3670886075949367
+          }
+        },
+        "L_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.4810126582278481
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5063291139240507
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5189873417721519,
+            "author_truth": 0.5189873417721519
+          }
+        },
+        "L_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.5443037974683544,
+            "author_truth": 0.5063291139240507
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5949367088607594,
+            "author_truth": 0.5569620253164557
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5949367088607594,
+            "author_truth": 0.569620253164557
+          }
+        },
+        "L_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.11392405063291139,
+            "author_truth": 0.12658227848101267
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.35443037974683544,
+            "author_truth": 0.3670886075949367
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.379746835443038,
+            "author_truth": 0.3924050632911392
+          }
+        }
+      }
+    }
+  },
+  "visual_genome": {
+    "wikidata": {
+      "matching_rule": "label_and_synset",
+      "paired_entries": 439,
+      "historical_entries": 600,
+      "truth_set_changes": 45,
+      "changed_labels": [
+        "atomizer",
+        "avenue",
+        "bag",
+        "bag",
+        "boiler",
+        "bus",
+        "cameraman",
+        "can",
+        "cashew",
+        "club",
+        "curtain",
+        "dais",
+        "deformity",
+        "Ea",
+        "elf",
+        "fence",
+        "gardener",
+        "girl",
+        "hovel",
+        "ivy",
+        "kabob",
+        "koala",
+        "loon",
+        "mango",
+        "marketplace",
+        "medicine",
+        "Netherlands",
+        "orangutan",
+        "owl",
+        "pavilion",
+        "peacock",
+        "pieplant",
+        "racetrack",
+        "ragwort",
+        "rhinoceros",
+        "rosette",
+        "seaport",
+        "shooting",
+        "sweetbrier",
+        "sword",
+        "talus",
+        "tartan",
+        "terminal",
+        "winch",
+        "windsock"
+      ],
+      "metrics": {
+        "S|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.004555808656036446,
+            "author_truth": 0.004555808656036446
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.06150341685649203,
+            "author_truth": 0.06150341685649203
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.17312072892938496,
+            "author_truth": 0.16400911161731208
+          }
+        },
+        "S|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.004555808656036446,
+            "author_truth": 0.004555808656036446
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.06150341685649203,
+            "author_truth": 0.06150341685649203
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.18223234624145787,
+            "author_truth": 0.17312072892938496
+          }
+        },
+        "S|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.2437357630979499,
+            "author_truth": 0.23234624145785876
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.43507972665148065,
+            "author_truth": 0.4123006833712984
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5170842824601367,
+            "author_truth": 0.49658314350797267
+          }
+        },
+        "S_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.5876993166287016,
+            "author_truth": 0.5671981776765376
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7494305239179955,
+            "author_truth": 0.7289293849658315
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7630979498861048,
+            "author_truth": 0.7357630979498861
+          }
+        },
+        "S_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.5216400911161732,
+            "author_truth": 0.5011389521640092
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7380410022779044,
+            "author_truth": 0.7175398633257403
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7881548974943052,
+            "author_truth": 0.7676537585421412
+          }
+        },
+        "S_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.275626423690205,
+            "author_truth": 0.2619589977220957
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.49430523917995445,
+            "author_truth": 0.4715261958997722
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.592255125284738,
+            "author_truth": 0.571753986332574
+          }
+        },
+        "L|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.4054669703872437,
+            "author_truth": 0.39863325740318906
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.4988610478359909,
+            "author_truth": 0.48519362186788156
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5284738041002278,
+            "author_truth": 0.5148063781321185
+          }
+        },
+        "L|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.43735763097949887,
+            "author_truth": 0.42596810933940776
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5808656036446469,
+            "author_truth": 0.5580865603644647
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6173120728929385,
+            "author_truth": 0.5945330296127562
+          }
+        },
+        "L|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.3895216400911162,
+            "author_truth": 0.3735763097949886
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5580865603644647,
+            "author_truth": 0.5353075170842825
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6150341685649203,
+            "author_truth": 0.592255125284738
+          }
+        },
+        "L_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.5649202733485194,
+            "author_truth": 0.5558086560364465
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5899772209567198,
+            "author_truth": 0.5785876993166287
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5968109339407744,
+            "author_truth": 0.5831435079726651
+          }
+        },
+        "L_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.5740318906605922,
+            "author_truth": 0.5558086560364465
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7312072892938497,
+            "author_truth": 0.7107061503416856
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.765375854214123,
+            "author_truth": 0.744874715261959
+          }
+        },
+        "L_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.4054669703872437,
+            "author_truth": 0.3895216400911162
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5876993166287016,
+            "author_truth": 0.5649202733485194
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6400911161731208,
+            "author_truth": 0.6173120728929385
+          }
+        }
+      }
+    },
+    "dbpedia": {
+      "matching_rule": "label_and_synset",
+      "paired_entries": 107,
+      "historical_entries": 150,
+      "truth_set_changes": 21,
+      "changed_labels": [
+        "alfalfa",
+        "atomizer",
+        "Bristol",
+        "can",
+        "club",
+        "elf",
+        "fence",
+        "fiberboard",
+        "goat",
+        "Jesus",
+        "koala",
+        "mammal",
+        "pavilion",
+        "sealant",
+        "shooting",
+        "stream",
+        "talus",
+        "tartan",
+        "tribe",
+        "turkey",
+        "West"
+      ],
+      "metrics": {
+        "S|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.21495327102803738,
+            "author_truth": 0.205607476635514
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.411214953271028,
+            "author_truth": 0.38317757009345793
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5514018691588785,
+            "author_truth": 0.5046728971962616
+          }
+        },
+        "S|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.22429906542056074,
+            "author_truth": 0.21495327102803738
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.42990654205607476,
+            "author_truth": 0.40186915887850466
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5981308411214953,
+            "author_truth": 0.5420560747663551
+          }
+        },
+        "S|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.2897196261682243,
+            "author_truth": 0.2616822429906542
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.3925233644859813,
+            "author_truth": 0.3644859813084112
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.4766355140186916,
+            "author_truth": 0.4392523364485981
+          }
+        },
+        "S_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.14953271028037382,
+            "author_truth": 0.1308411214953271
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.308411214953271,
+            "author_truth": 0.27102803738317754
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.4205607476635514,
+            "author_truth": 0.37383177570093457
+          }
+        },
+        "S_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.11214953271028037,
+            "author_truth": 0.102803738317757
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.27102803738317754,
+            "author_truth": 0.24299065420560748
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.3644859813084112,
+            "author_truth": 0.3364485981308411
+          }
+        },
+        "S_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.205607476635514,
+            "author_truth": 0.16822429906542055
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.3644859813084112,
+            "author_truth": 0.3364485981308411
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.4205607476635514,
+            "author_truth": 0.38317757009345793
+          }
+        },
+        "L|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.6635514018691588,
+            "author_truth": 0.6074766355140186
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.6635514018691588,
+            "author_truth": 0.6074766355140186
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6635514018691588,
+            "author_truth": 0.6074766355140186
+          }
+        },
+        "L|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.6915887850467289,
+            "author_truth": 0.6261682242990654
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7757009345794392,
+            "author_truth": 0.7102803738317757
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.794392523364486,
+            "author_truth": 0.7289719626168224
+          }
+        },
+        "L|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.719626168224299,
+            "author_truth": 0.6635514018691588
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.794392523364486,
+            "author_truth": 0.7383177570093458
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8037383177570093,
+            "author_truth": 0.7476635514018691
+          }
+        },
+        "L_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.6635514018691588,
+            "author_truth": 0.6074766355140186
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.6635514018691588,
+            "author_truth": 0.6074766355140186
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.6635514018691588,
+            "author_truth": 0.6074766355140186
+          }
+        },
+        "L_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.6728971962616822,
+            "author_truth": 0.616822429906542
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7663551401869159,
+            "author_truth": 0.7009345794392523
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8037383177570093,
+            "author_truth": 0.7383177570093458
+          }
+        },
+        "L_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.6635514018691588,
+            "author_truth": 0.6074766355140186
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.7757009345794392,
+            "author_truth": 0.7102803738317757
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.8037383177570093,
+            "author_truth": 0.7383177570093458
+          }
+        }
+      }
+    },
+    "yago": {
+      "matching_rule": "label_and_synset",
+      "paired_entries": 439,
+      "historical_entries": 600,
+      "truth_set_changes": 77,
+      "changed_labels": [
+        "atomizer",
+        "Austin",
+        "avenue",
+        "awning",
+        "bag",
+        "batman",
+        "bill",
+        "Birmingham",
+        "boiler",
+        "boot",
+        "bus",
+        "cabana",
+        "cameo",
+        "cameraman",
+        "can",
+        "cape",
+        "cashew",
+        "Casper",
+        "Cheddar",
+        "chip",
+        "collar",
+        "depression",
+        "drag",
+        "draw",
+        "Ea",
+        "elf",
+        "Epirus",
+        "faucet",
+        "foil",
+        "gardener",
+        "garnish",
+        "giant",
+        "Greensboro",
+        "headset",
+        "hood",
+        "hovel",
+        "ivy",
+        "koala",
+        "lady",
+        "loon",
+        "macintosh",
+        "mango",
+        "marketplace",
+        "miniature",
+        "mosaic",
+        "Netherlands",
+        "Norfolk",
+        "orangutan",
+        "Othello",
+        "owl",
+        "palette",
+        "Panini",
+        "pavilion",
+        "peacock",
+        "racetrack",
+        "ragwort",
+        "Rhea",
+        "rhinoceros",
+        "Richards",
+        "rosette",
+        "salsa",
+        "sconce",
+        "scoop",
+        "shooting",
+        "sparkle",
+        "spring",
+        "stevedore",
+        "substation",
+        "sweetbrier",
+        "sword",
+        "talus",
+        "Tamale",
+        "Tara",
+        "terminal",
+        "trunk",
+        "visor",
+        "winch"
+      ],
+      "metrics": {
+        "S|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.32574031890660593,
+            "author_truth": 0.3211845102505695
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.43735763097949887,
+            "author_truth": 0.42369020501138954
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.49430523917995445,
+            "author_truth": 0.4806378132118451
+          }
+        },
+        "S|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.33940774487471526,
+            "author_truth": 0.3348519362186788
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.48291571753986334,
+            "author_truth": 0.4715261958997722
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5626423690205011,
+            "author_truth": 0.5466970387243736
+          }
+        },
+        "S|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.1571753986332574,
+            "author_truth": 0.14578587699316628
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.39635535307517084,
+            "author_truth": 0.37585421412300685
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.4874715261958998,
+            "author_truth": 0.4624145785876993
+          }
+        },
+        "S_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.5125284738041003,
+            "author_truth": 0.4920273348519362
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5535307517084282,
+            "author_truth": 0.5261958997722096
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5535307517084282,
+            "author_truth": 0.5261958997722096
+          }
+        },
+        "S_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.5398633257403189,
+            "author_truth": 0.5125284738041003
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.6879271070615034,
+            "author_truth": 0.6492027334851936
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.715261958997722,
+            "author_truth": 0.6765375854214123
+          }
+        },
+        "S_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.1867881548974943,
+            "author_truth": 0.17084282460136674
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.4123006833712984,
+            "author_truth": 0.3917995444191344
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.4920273348519362,
+            "author_truth": 0.4646924829157175
+          }
+        },
+        "L|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.5079726651480638,
+            "author_truth": 0.5011389521640092
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5079726651480638,
+            "author_truth": 0.5011389521640092
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.510250569476082,
+            "author_truth": 0.5011389521640092
+          }
+        },
+        "L|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.5398633257403189,
+            "author_truth": 0.530751708428246
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5740318906605922,
+            "author_truth": 0.5671981776765376
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5968109339407744,
+            "author_truth": 0.5831435079726651
+          }
+        },
+        "L|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.17084282460136674,
+            "author_truth": 0.16173120728929385
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.44419134396355353,
+            "author_truth": 0.4305239179954442
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5353075170842825,
+            "author_truth": 0.5148063781321185
+          }
+        },
+        "L_links|fq": {
+          "hit@1": {
+            "reconstructed_truth": 0.510250569476082,
+            "author_truth": 0.49658314350797267
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.5125284738041003,
+            "author_truth": 0.5011389521640092
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5125284738041003,
+            "author_truth": 0.5011389521640092
+          }
+        },
+        "L_links|fc": {
+          "hit@1": {
+            "reconstructed_truth": 0.5945330296127562,
+            "author_truth": 0.5694760820045558
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.6924829157175398,
+            "author_truth": 0.6674259681093394
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.7015945330296127,
+            "author_truth": 0.6788154897494305
+          }
+        },
+        "L_links|fc+fd": {
+          "hit@1": {
+            "reconstructed_truth": 0.17995444191343962,
+            "author_truth": 0.17084282460136674
+          },
+          "hit@3": {
+            "reconstructed_truth": 0.4510250569476082,
+            "author_truth": 0.43735763097949887
+          },
+          "hit@5": {
+            "reconstructed_truth": 0.5375854214123007,
+            "author_truth": 0.5170842824601367
+          }
+        }
+      }
+    }
+  }
+}

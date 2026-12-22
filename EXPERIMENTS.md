@@ -70,3 +70,23 @@ Failure-path command using an empty temporary cache, one COCO/WikiData entry:
 Result: 28 missing queries, diagnostic file marked incomplete, exit status 2.
 No failed query is certified as a successful reproduction. Four reproduction
 figures were generated as both PNG and SVG in `research/runs/recorded/figures/`.
+
+## E5 — recovered author measurements
+
+Pinned private source: Dorteel/pel@b57cba56 (2024-04-15), retrieved through the
+authorized GitHub connector. `import_author_artifacts.py` converted original
+80 COCO/2,399 VG truth and compacted the final per-entry VG hit flags.
+`python3 research/experiments/evaluate_author_results.py`: all 108 published
+VG cells match at two decimals. Coverage: 81 cells n=2,399, 6 cells n=60,
+21 cells n=59. No observed-row monotonicity violation. This is aggregation
+reproduction, not new KG acquisition. Full source-code re-execution is pending.
+
+The corrected install.sh also completed all three project-local corpus downloads
+in the isolated environment. Its corpus directory is private (mode 700), as
+required by NLTK. The earlier failed installer attempt is resolved.
+
+Author baseline checks: 40 tests passed in 5.38 seconds. The source selection
+probe on Python 3.12/WordNet 3.1 confirms seed-dependent candidate membership
+(seeds 0, 1, 2). A paired truth-sensitivity experiment retains fixed predictions
+and stores all hit@1/3/5 changes; coverage and changed-truth counts are documented
+in author_source_audit.md. Original benchmark recovery is not a new live run.

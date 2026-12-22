@@ -1,5 +1,10 @@
 # Reproduction methodology
 
+> Historical reconstruction: original source and truth were recovered through
+> authorized GitHub access on 2026-12-22. See [author_source_audit.md](author_source_audit.md)
+> for material algorithm differences and direct recovery of published VG aggregates.
+
+
 Companion to `specification.md` (what is implemented and why) — this file says
 how the experiments are run, what is recorded, and how each component is
 tested.

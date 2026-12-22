@@ -21,3 +21,8 @@ research/reproduction/specification.md. Preserve existing work and history.
   history rewriting or unrelated changes without explicit authorization.
 - Future improvements must check observable-label overlap between splits and
   report candidate-pool/feature differences from the historical baseline.
+
+Author source is now accessible through authorized GitHub; read
+research/reproduction/author_source_audit.md before fidelity claims. Distinguish
+paper-text reconstruction, author measurement aggregation and source-compatible
+re-execution. Preserve blank author flags and report each metric denominator.

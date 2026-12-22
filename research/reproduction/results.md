@@ -1,5 +1,10 @@
 # Reproduction results
 
+> Historical reconstruction: original source and truth were recovered through
+> authorized GitHub access on 2026-12-22. See [author_source_audit.md](author_source_audit.md)
+> for material algorithm differences and direct recovery of published VG aggregates.
+
+
 Measured 10–12 November 2026 against the live SPARQL endpoints of WikiData,
 DBpedia and YAGO (4.5). Stored measurements:
 `research/experiments/results/reproduction/`. Everything here is regenerated

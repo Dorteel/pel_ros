@@ -6,7 +6,14 @@ ISWC 2024). English detector labels are expanded through WordNet, retrieved from
 WikiData/DBpedia/YAGO and ranked by class similarity. The research code is plain
 Python, separate from the ROS 2 packages in this repository.
 
-**Status: partial scientific reproduction.** Both existing research branches are
+**Status: partial scientific reproduction, with original author artifacts recovered.**
+[Author-source audit](research/reproduction/author_source_audit.md) documents exact
+recovery of all 108 published VG metric aggregates and incomplete L_links coverage
+(59/60 observed entries). Run `./evaluate.sh --author`.
+The earlier baseline remains a paper-text reconstruction and differs from the
+recovered author implementation.
+
+ Both existing research branches are
 preserved: `research/paper-reproduction` contains the baseline;
 `research/paper-improvements` adds H1–H5, analysis and tutorials. Graph versions,
 reconstructed truth and evaluation samples differ from the paper. Historical

@@ -1,5 +1,18 @@
 # Research status — 2026-12-22
 
+## Latest finding: original source recovered
+
+Authorized GitHub access recovered `Dorteel/pel` at `b57cba56` (2024-04-15),
+including original COCO/VG truth and final VG measurements. All 108 published
+VG metric cells recalculate exactly at two decimals. However, the 27 L_links
+cells contain only 59/60 observed entries in the recovered artifact; 81 others
+contain all 2,399. See `research/reproduction/author_source_audit.md`.
+
+The original implementation differs materially from the paper-text reconstruction.
+Exact cache replay verifies that reconstruction, not author-code equivalence.
+Earlier source-unavailability statements below describe the initial recovery only.
+
+
 ## Recovered state
 
 The working tree was clean. `research/paper-reproduction` ended at `374601a`
