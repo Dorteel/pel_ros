@@ -32,8 +32,8 @@ def main():
         if not args.live:
             command.append('--offline')
         if args.profile == 'smoke':
-            command.extend(['--max-entries', '5'])
-        elif args.profile == 'recorded':
+            command.extend(['--first-entries', '5'])
+        if args.profile in ('smoke', 'recorded'):
             for key in ('max_entries', 'subset_size'):
                 if key in run:
                     command.extend(['--' + key.replace('_', '-'), str(run[key])])

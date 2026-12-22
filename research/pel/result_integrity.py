@@ -26,7 +26,7 @@ def validate_run(run, ground_truth=None):
         errors.append('duplicate evaluation entry')
     if ground_truth is not None:
         selected = select_entries(ground_truth, run.get('max_entries'), run.get('seed', 0),
-                                  run.get('subset_size'))
+                                  run.get('subset_size'), run.get('first_entries'))
         if keys != [(e['label'], e['synset']) for e in selected]:
             errors.append('entry sequence does not match configured sample')
         truth_by_key = {(e['label'], e['synset']): e['ground_truth'][run['knowledge_graph']]

@@ -30,14 +30,14 @@ from pel.sparql_client import CachedSparqlClient               # noqa: E402
 
 
 def load_entries(dataset: str, max_entries: int | None = None, seed: int = 0,
-                 subset_size: int | None = None) -> list[dict]:
+                 subset_size: int | None = None, first_entries: int | None = None) -> list[dict]:
     """Ground-truth entries; optionally a seeded simple random sample of them
     (the same sample for every knowledge graph and every method), and
     optionally a seeded random subset of that sample (for an endpoint that is
     too slow for the whole sample; the subset is nested in the sample)."""
     path = RESEARCH / "data" / "ground_truth" / f"{dataset}.json"
     entries = json.loads(path.read_text())["entries"]
-    return select_entries(entries, max_entries, seed, subset_size)
+    return select_entries(entries, max_entries, seed, subset_size, first_entries)
 
 
 def main() -> None:
@@ -50,6 +50,7 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=0, help="seed of the entry sample")
     parser.add_argument("--subset-size", type=int, default=None,
                         help="evaluate only a seeded random subset of the sample")
+    parser.add_argument("--first-entries", type=int, help="verification only: prefix of configured sample")
     parser.add_argument("--label-case", choices=["as_is", "capitalize"], default=None,
                         help="override the graph's label casing (sensitivity analysis)")
     parser.add_argument("--offline", action="store_true", help="use cached responses only")
@@ -65,7 +66,7 @@ def main() -> None:
     client = CachedSparqlClient(args.cache_dir / f"{kg.name}.sqlite",
                                 offline=args.offline)
     access = KnowledgeGraphAccess(kg, client, args.result_limit)
-    entries = load_entries(args.dataset, args.max_entries, args.seed, args.subset_size)
+    entries = load_entries(args.dataset, args.max_entries, args.seed, args.subset_size, args.first_entries)
     started = time.monotonic()
     result = reproduce_experiment(entries, access, progress=lambda done, total: print(
         f"[{args.dataset}/{kg.name}] {done}/{total} labels, {time.monotonic() - started:.0f}s, "
@@ -77,7 +78,7 @@ def main() -> None:
                      "scoring_wordnet_version": wordnet.get_version()})
     output = {"dataset": args.dataset, "knowledge_graph": kg.name, "endpoint": kg.endpoint,
               "result_limit": args.result_limit, "max_entries": args.max_entries,
-              "seed": args.seed, "subset_size": args.subset_size, "label_case": kg.label_case,
+              "seed": args.seed, "subset_size": args.subset_size, "first_entries": args.first_entries, "label_case": kg.label_case,
               "metadata": metadata, **result}
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)

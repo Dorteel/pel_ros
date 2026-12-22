@@ -83,3 +83,12 @@ def test_historical_evidence_is_internally_consistent(dataset, kg):
     run = json.loads((research / 'experiments/results/reproduction' / f'{dataset}_{kg}.json').read_text())
     truth = json.loads((research / 'data/ground_truth' / f'{dataset}.json').read_text())['entries']
     assert validate_run(run, truth) == []
+
+
+def test_smoke_prefix_stays_inside_the_configured_historical_sample():
+    entries = [{'label': str(i)} for i in range(1965)]
+    original = select_entries(entries, 600, 0, 150)
+    smoke = select_entries(entries, 600, 0, 150, first_entries=5)
+    assert smoke == original[:5]
+    with pytest.raises(ValueError):
+        select_entries(entries, first_entries=-1)
