@@ -1,6 +1,6 @@
 # Algorithm checkpoint
 
-The twelve condition classes in `conditions.py` implement the four query
+The twelve condition classes in `conditions.py` compose the four query
 conditions (S, S_links, L, L_links) and three mapping processes (fq, fc, fc+fd)
 from Table 1 of the ISWC 2024 paper. Use the same classes with any of the three
 target graphs. A condition accepts a perceived **label**, not ground truth, and
@@ -14,11 +14,23 @@ It does not evaluate hits or make experimental claims.
    `LabelQueryOrderedByLinkCount` (L_links).
 2. `knowledge_graph.py`: graph adapters, retrieval, class labels.
 3. `wordnet.py`: lexical access (WordNet 3.1 nouns).
-4. `conditions.py`: `QueryOnly` (fq), `CandidateSelection` (fc),
+4. `pel.py`: `PerceivedEntityLinker`, with independent querying, candidate
+   selection, and disambiguation methods.
+5. `conditions.py`: `QueryOnly` (fq), `CandidateSelection` (fc),
    `CandidateSelectionAndDisambiguation` (fc+fd), then their twelve named
    combinations with the four query types. The `name` attributes retain the
    paper identifiers for reporting.
-5. `query_client.py`: exact query/response capture and strict offline replay.
+6. `query_client.py`: exact query/response capture and strict offline replay.
+
+A condition takes a `PerceivedEntityLinker` rather than implementing any
+algorithm itself. Configure the linker once for a graph and reuse it across
+conditions, for example:
+
+```python
+linker = PerceivedEntityLinker(graph)
+condition = SimpleQueryWithCandidateSelection(linker)
+ranking = condition.run("couch")
+```
 
 ## Intentional design choices
 

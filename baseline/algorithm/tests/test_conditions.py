@@ -15,6 +15,7 @@ from algorithm.conditions import (
     SimpleQueryWithCandidateSelectionAndDisambiguation,
 )
 from algorithm.knowledge_graph import Candidate, Wikidata, DBpedia, YAGO
+from algorithm.pel import PerceivedEntityLinker
 from algorithm.queries import (
     SimpleQuery,
     SimpleQueryOrderedByLinkCount,
@@ -80,10 +81,8 @@ class ConditionsTest(unittest.TestCase):
         self.assertEqual({cls.name for cls in CONDITIONS}, expected)
         for cls in CONDITIONS:
             graph = FixtureGraph()
-            if issubclass(cls, CandidateSelection):
-                instance = cls(graph, FixtureWordNet())
-            else:
-                instance = cls(graph)
+            linker = PerceivedEntityLinker(graph, FixtureWordNet())
+            instance = cls(linker)
             result = instance.run("couch")
             self.assertTrue(result)
             self.assertEqual(
@@ -99,14 +98,15 @@ class ConditionsTest(unittest.TestCase):
     def test_query_only_retrieves_original_name_once(self):
         graph = FixtureGraph()
         self.assertEqual(
-            iris(SimpleQueryOnly(graph).run("couch")),
+            iris(SimpleQueryOnly(PerceivedEntityLinker(graph)).run("couch")),
             ["urn:wrong", "urn:right"],
         )
         self.assertEqual(graph.retrieval_calls, [("S", "couch", 5)])
 
     def test_candidate_selection_deduplicates(self):
         graph = FixtureGraph()
-        condition = SimpleQueryWithCandidateSelection(graph, FixtureWordNet())
+        linker = PerceivedEntityLinker(graph, FixtureWordNet())
+        condition = SimpleQueryWithCandidateSelection(linker)
         self.assertEqual(
             iris(condition.run("couch")),
             ["urn:wrong", "urn:right", "urn:other"],
@@ -115,22 +115,40 @@ class ConditionsTest(unittest.TestCase):
 
     def test_link_counts_are_numeric_descending(self):
         graph = FixtureGraph()
-        condition = SimpleQueryOrderedByLinkCountWithCandidateSelection(
-            graph, FixtureWordNet()
-        )
+        linker = PerceivedEntityLinker(graph, FixtureWordNet())
+        condition = SimpleQueryOrderedByLinkCountWithCandidateSelection(linker)
         self.assertEqual(
             iris(condition.run("couch")),
             ["urn:wrong", "urn:other", "urn:right"],
         )
 
     def test_disambiguation_uses_class_similarity(self):
-        condition = SimpleQueryWithCandidateSelectionAndDisambiguation(
-            FixtureGraph(), FixtureWordNet()
-        )
+        linker = PerceivedEntityLinker(FixtureGraph(), FixtureWordNet())
+        condition = SimpleQueryWithCandidateSelectionAndDisambiguation(linker)
         result = condition.run("couch")
         self.assertEqual(iris(result), ["urn:right", "urn:wrong", "urn:other"])
         self.assertEqual(result[0].semantic_score, 1.0)
         self.assertEqual(result[0].class_labels, ("couch",))
+
+    def test_linker_operations_work_independently_of_conditions(self):
+        graph = FixtureGraph()
+        linker = PerceivedEntityLinker(graph, FixtureWordNet())
+        query = SimpleQuery()
+
+        candidates = linker.select_candidates("couch", query)
+        self.assertEqual(iris(candidates), ["urn:wrong", "urn:right", "urn:other"])
+        self.assertEqual(graph.class_calls, [])
+
+        ranked = linker.disambiguate("couch", candidates)
+        self.assertEqual(iris(ranked), ["urn:right", "urn:wrong", "urn:other"])
+        self.assertEqual(len(graph.retrieval_calls), 2)
+        self.assertEqual(len(graph.class_calls), 3)
+
+    def test_query_only_does_not_initialize_wordnet(self):
+        linker = PerceivedEntityLinker(FixtureGraph())
+        self.assertIsNone(linker.wordnet)
+        linker.query_candidates("couch", SimpleQuery())
+        self.assertIsNone(linker.wordnet)
 
     def test_queries_are_explicit_and_escaped(self):
         for cls in (

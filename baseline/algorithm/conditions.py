@@ -1,117 +1,39 @@
 """The three mapping processes and twelve explicit experiment conditions."""
 
-from dataclasses import replace
-
+from .pel import PerceivedEntityLinker
 from .queries import (
     SimpleQuery,
     SimpleQueryOrderedByLinkCount,
     LabelQuery,
     LabelQueryOrderedByLinkCount,
-    positive_limit,
 )
-from .wordnet import WordNet
 
 
 class QueryOnly:
-    """Query the perceived label directly, without selection/disambiguation."""
+    """Query the perceived label directly."""
 
     query = None
 
-    def __init__(self, graph, retrieval_limit: int = 5):
-        self.graph = graph
-        self.retrieval_limit = positive_limit(retrieval_limit)
+    def __init__(self, linker: PerceivedEntityLinker):
+        self.linker = linker
 
     def run(self, label: str):
-        return self.graph.retrieve(self.query, label, self.retrieval_limit)
+        return self.linker.query_candidates(label, self.query)
 
 
 class CandidateSelection(QueryOnly):
-    """Algorithm 1: select alternative names and retrieve candidate entities."""
-
-    def __init__(
-        self,
-        graph,
-        wordnet=None,
-        name_limit: int = 5,
-        retrieval_limit: int = 5,
-    ):
-        super().__init__(graph, retrieval_limit)
-        self.wordnet = WordNet() if wordnet is None else wordnet
-        self.name_limit = positive_limit(name_limit)
-
-    def select_names(self, label: str) -> list[str]:
-        candidate_names = self.wordnet.names(label)
-        candidate_names.sort(
-            key=lambda name: (self.wordnet.distance(label, name), name)
-        )
-        return candidate_names[:self.name_limit]
+    """Use candidate selection without disambiguation."""
 
     def run(self, label: str):
-        candidates = []
-        for name in self.select_names(label):
-            candidates.extend(
-                self.graph.retrieve(self.query, name, self.retrieval_limit)
-            )
-
-        # In link-count conditions, pool the retrieved lists by numeric link count.
-        if self.query.count_links:
-            candidates.sort(
-                key=lambda candidate: (-candidate.link_count, candidate.iri)
-            )
-
-        # Keep the first occurrence of each entity, in final candidate order.
-        unique_candidates = []
-        seen_iris = set()
-        for candidate in candidates:
-            if candidate.iri not in seen_iris:
-                unique_candidates.append(candidate)
-                seen_iris.add(candidate.iri)
-
-        return unique_candidates
+        return self.linker.select_candidates(label, self.query)
 
 
 class CandidateSelectionAndDisambiguation(CandidateSelection):
-    """Algorithm 2: select candidates, then rank them by class similarity."""
-
-    def __init__(
-        self,
-        graph,
-        wordnet=None,
-        name_limit: int = 5,
-        retrieval_limit: int = 5,
-        class_limit: int = 1,
-    ):
-        super().__init__(graph, wordnet, name_limit, retrieval_limit)
-        self.class_limit = positive_limit(class_limit)
+    """Use candidate selection followed by disambiguation."""
 
     def run(self, label: str):
-        candidates = super().run(label)
-        label_synsets = self.wordnet.synsets(label)
-        scored_candidates = []
-
-        for candidate in candidates:
-            class_labels = self.graph.class_labels(candidate.iri, self.class_limit)
-            highest_similarity = 0.0
-
-            for class_label in class_labels:
-                for class_synset in self.wordnet.synsets(class_label):
-                    for label_synset in label_synsets:
-                        similarity = (
-                            class_synset.path_similarity(label_synset) or 0.0
-                        )
-                        highest_similarity = max(highest_similarity, similarity)
-
-            scored_candidates.append(
-                replace(
-                    candidate,
-                    class_labels=tuple(class_labels),
-                    semantic_score=highest_similarity,
-                )
-            )
-
-        # Stable ties preserve the CandidateSelection ranking.
-        scored_candidates.sort(key=lambda candidate: -candidate.semantic_score)
-        return scored_candidates
+        candidates = self.linker.select_candidates(label, self.query)
+        return self.linker.disambiguate(label, candidates)
 
 
 # Every Table 1 condition is a named class. These classes contain no duplicated
