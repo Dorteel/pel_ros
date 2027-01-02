@@ -19,6 +19,8 @@ fixed dataset denominator. [Summary and limitations](20270102-paper-comparison/s
 [LaTeX table](20270102-paper-comparison/updated_tables.tex),
 [exact numerical comparison CSV](20270102-paper-comparison/comparison.csv).
 
+**Verified offline replay:** all 89,244 ranked candidate lists reconstructed exactly from the public recordings; all 216 evaluated metric values and 51 unit tests also passed. See [replay verification](20270102-paper-comparison/replay_verification.json).
+
 ## Run artifacts
 
 Each graph folder contains the evaluated `coco.csv` and `visual_genome.csv`,

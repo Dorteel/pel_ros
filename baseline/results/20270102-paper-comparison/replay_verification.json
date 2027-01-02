@@ -1,0 +1,46 @@
+{
+  "verified_at": "2027-01-02T08:19:49.971812+00:00",
+  "baseline_commit": "0a59969414c38b33e949ec2482ab8f6b9e00ed64",
+  "unit_tests_passed": 51,
+  "result_metrics_verified": 216,
+  "rankings_verified": 89244,
+  "verification": "Full strict offline algorithmic replay from public sanitized archives; ranked candidate lists, label/synset, conditions, keys and status exactly equal; evaluation CSV values also verified from stored rankings. No live queries.",
+  "runs": [
+    {
+      "graph": "wikidata",
+      "source_run": "20270101T191712Z-deterministic-wikidata-coco-vg-full",
+      "successful_rankings": 29748,
+      "failed_rankings": 0,
+      "archive_sha256": "df644dce01370a4ea400a941bab4bb4cce53144617839af000da6430d1e66b68",
+      "canonical_record_sha256": "cca8b9f3a8123113c1eded281a05900b5893f2d38ebb75f11da840fb66523678",
+      "canonical_replay_sha256": "cca8b9f3a8123113c1eded281a05900b5893f2d38ebb75f11da840fb66523678",
+      "rankings_exact_match": true,
+      "mode": "replay",
+      "replayed_at": "2027-01-02T08:19:17.802111+00:00"
+    },
+    {
+      "graph": "yago",
+      "source_run": "20270101T191712Z-deterministic-yago-coco-vg-full",
+      "successful_rankings": 29748,
+      "failed_rankings": 0,
+      "archive_sha256": "0f6ae1d768b0d5a32a212de7e7e87df74ec226e3ce3049591a1ac7bc11bbd820",
+      "canonical_record_sha256": "0a92aecbadaff4fb5666721cd3503d56f05dd98f890ecc22b472314f8d006152",
+      "canonical_replay_sha256": "0a92aecbadaff4fb5666721cd3503d56f05dd98f890ecc22b472314f8d006152",
+      "rankings_exact_match": true,
+      "mode": "replay",
+      "replayed_at": "2027-01-02T08:19:10.290533+00:00"
+    },
+    {
+      "graph": "dbpedia",
+      "source_run": "20270101T200748Z-deterministic-dbpedia-coco-vg-full",
+      "successful_rankings": 29748,
+      "failed_rankings": 0,
+      "archive_sha256": "ec67cff7aca5957831026bf72b806be1fdd774d627fa80cda9340ba3e3c983f4",
+      "canonical_record_sha256": "171a4ab6e038d33b37f1e2b1c6e723fcd93e22e2db0c73c1bb33a2f679835dfe",
+      "canonical_replay_sha256": "171a4ab6e038d33b37f1e2b1c6e723fcd93e22e2db0c73c1bb33a2f679835dfe",
+      "rankings_exact_match": true,
+      "mode": "replay",
+      "replayed_at": "2027-01-02T08:18:14.289501+00:00"
+    }
+  ]
+}
