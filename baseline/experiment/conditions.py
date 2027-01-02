@@ -1,7 +1,7 @@
 """The three mapping processes and twelve explicit experiment conditions."""
 
-from .pel import PerceivedEntityLinker
-from .queries import (
+from algorithm.pel import PerceivedEntityLinker
+from algorithm.queries import (
     SimpleQuery,
     SimpleQueryOrderedByLinkCount,
     LabelQuery,

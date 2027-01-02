@@ -1,0 +1,217 @@
+dataset,query,process,graph,metric,published,recomputed_same_metric,observed_n,missing_flags,status
+coco,S,fq,wikidata,hit@1,0.08,0.075,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S,fq,wikidata,hit@3,0.19,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fq,wikidata,hit@5,0.4,0.1875,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S,fq,dbpedia,hit@1,0.19,0.1875,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S,fq,dbpedia,hit@3,0.4,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fq,dbpedia,hit@5,0.48,0.4,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S,fq,yago,hit@1,0.49,0.4875,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S,fq,yago,hit@3,0.59,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fq,yago,hit@5,0.7,0.5875,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S,fc,wikidata,hit@1,0.07,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,wikidata,hit@3,0.23,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,wikidata,hit@5,0.41,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,dbpedia,hit@1,0.19,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,dbpedia,hit@3,0.4,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,dbpedia,hit@5,0.47,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,yago,hit@1,0.51,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,yago,hit@3,0.65,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc,yago,hit@5,0.72,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,wikidata,hit@1,0.07,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,wikidata,hit@3,0.23,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,wikidata,hit@5,0.41,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,dbpedia,hit@1,0.19,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,dbpedia,hit@3,0.41,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,dbpedia,hit@5,0.49,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,yago,hit@1,0.51,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,yago,hit@3,0.69,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S,fc+fd,yago,hit@5,0.71,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fq,wikidata,hit@1,0.59,0.5875,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S_links,fq,wikidata,hit@3,0.94,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fq,wikidata,hit@5,0.94,0.9375,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S_links,fq,dbpedia,hit@1,0.24,0.2375,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S_links,fq,dbpedia,hit@3,0.65,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fq,dbpedia,hit@5,0.75,0.65,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S_links,fq,yago,hit@1,0.71,0.7125,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S_links,fq,yago,hit@3,0.78,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fq,yago,hit@5,0.78,0.775,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,S_links,fc,wikidata,hit@1,0.59,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,wikidata,hit@3,0.71,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,wikidata,hit@5,0.95,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,dbpedia,hit@1,0.24,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,dbpedia,hit@3,0.19,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,dbpedia,hit@5,0.56,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,yago,hit@1,0.62,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,yago,hit@3,0.75,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc,yago,hit@5,0.8,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,wikidata,hit@1,0.59,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,wikidata,hit@3,0.94,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,wikidata,hit@5,0.97,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,dbpedia,hit@1,0.24,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,dbpedia,hit@3,0.65,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,dbpedia,hit@5,0.75,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,yago,hit@1,0.71,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,yago,hit@3,0.78,,,,unavailable as full stated experiment; see separate legacy audit
+coco,S_links,fc+fd,yago,hit@5,0.8,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fq,wikidata,hit@1,0.5,0.5,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L,fq,wikidata,hit@3,0.7,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fq,wikidata,hit@5,0.65,0.7,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L,fq,dbpedia,hit@1,0.68,0.675,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L,fq,dbpedia,hit@3,0.84,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fq,dbpedia,hit@5,0.84,0.8375,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L,fq,yago,hit@1,0.4,0.4,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L,fq,yago,hit@3,0.57,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fq,yago,hit@5,0.65,0.575,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L,fc,wikidata,hit@1,0.69,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,wikidata,hit@3,0.75,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,wikidata,hit@5,0.8,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,dbpedia,hit@1,0.69,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,dbpedia,hit@3,0.86,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,dbpedia,hit@5,0.86,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,yago,hit@1,0.53,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,yago,hit@3,0.62,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc,yago,hit@5,0.68,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,wikidata,hit@1,0.69,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,wikidata,hit@3,0.78,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,wikidata,hit@5,0.79,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,dbpedia,hit@1,0.69,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,dbpedia,hit@3,0.88,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,dbpedia,hit@5,0.88,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,yago,hit@1,0.55,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,yago,hit@3,0.61,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L,fc+fd,yago,hit@5,0.68,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fq,wikidata,hit@1,0.51,0.5125,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L_links,fq,wikidata,hit@3,0.8,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fq,wikidata,hit@5,0.8,0.8,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L_links,fq,dbpedia,hit@1,0.84,0.8375,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L_links,fq,dbpedia,hit@3,0.84,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fq,dbpedia,hit@5,0.84,0.8375,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L_links,fq,yago,hit@1,0.64,0.6375,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L_links,fq,yago,hit@3,0.65,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fq,yago,hit@5,0.65,0.65,80,0,"older query-only artifact, actual column label; not identified as final Table 1 run"
+coco,L_links,fc,wikidata,hit@1,0.14,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,wikidata,hit@3,0.66,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,wikidata,hit@5,0.82,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,dbpedia,hit@1,0.45,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,dbpedia,hit@3,0.85,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,dbpedia,hit@5,0.86,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,yago,hit@1,0.28,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,yago,hit@3,0.64,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc,yago,hit@5,0.69,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,wikidata,hit@1,0.51,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,wikidata,hit@3,0.8,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,wikidata,hit@5,0.84,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,dbpedia,hit@1,0.84,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,dbpedia,hit@3,0.88,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,dbpedia,hit@5,0.88,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,yago,hit@1,0.64,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,yago,hit@3,0.68,,,,unavailable as full stated experiment; see separate legacy audit
+coco,L_links,fc+fd,yago,hit@5,0.69,,,,unavailable as full stated experiment; see separate legacy audit
+visual_genome,S,fq,wikidata,hit@1,0.01,0.006252605252188412,2399,0,author aggregate
+visual_genome,S,fq,wikidata,hit@3,0.07,0.07378074197582327,2399,0,author aggregate
+visual_genome,S,fq,wikidata,hit@5,0.17,0.16590245935806586,2399,0,author aggregate
+visual_genome,S,fq,dbpedia,hit@1,0.09,0.08920383493122135,2399,0,author aggregate
+visual_genome,S,fq,dbpedia,hit@3,0.16,0.1629845769070446,2399,0,author aggregate
+visual_genome,S,fq,dbpedia,hit@5,0.2,0.19966652771988327,2399,0,author aggregate
+visual_genome,S,fq,yago,hit@1,0.37,0.3676531888286786,2399,0,author aggregate
+visual_genome,S,fq,yago,hit@3,0.5,0.5022926219258024,2399,0,author aggregate
+visual_genome,S,fq,yago,hit@5,0.55,0.5514797832430179,2399,0,author aggregate
+visual_genome,S,fc,wikidata,hit@1,0.04,0.04335139641517299,2399,0,author aggregate
+visual_genome,S,fc,wikidata,hit@3,0.14,0.14047519799916633,2399,0,author aggregate
+visual_genome,S,fc,wikidata,hit@5,0.25,0.248020008336807,2399,0,author aggregate
+visual_genome,S,fc,dbpedia,hit@1,0.13,0.12505210504376824,2399,0,author aggregate
+visual_genome,S,fc,dbpedia,hit@3,0.22,0.22175906627761569,2399,0,author aggregate
+visual_genome,S,fc,dbpedia,hit@5,0.27,0.267611504793664,2399,0,author aggregate
+visual_genome,S,fc,yago,hit@1,0.45,0.4539391413088787,2399,0,author aggregate
+visual_genome,S,fc,yago,hit@3,0.6,0.5981659024593581,2399,0,author aggregate
+visual_genome,S,fc,yago,hit@5,0.66,0.6577740725302209,2399,0,author aggregate
+visual_genome,S,fc+fd,wikidata,hit@1,0.22,0.21592330137557317,2399,0,author aggregate
+visual_genome,S,fc+fd,wikidata,hit@3,0.34,0.3363901625677366,2399,0,author aggregate
+visual_genome,S,fc+fd,wikidata,hit@5,0.37,0.3684868695289704,2399,0,author aggregate
+visual_genome,S,fc+fd,dbpedia,hit@1,0.14,0.1425593997498958,2399,0,author aggregate
+visual_genome,S,fc+fd,dbpedia,hit@3,0.22,0.22300958732805334,2399,0,author aggregate
+visual_genome,S,fc+fd,dbpedia,hit@5,0.28,0.27511463109629014,2399,0,author aggregate
+visual_genome,S,fc+fd,yago,hit@1,0.38,0.3809920800333472,2399,0,author aggregate
+visual_genome,S,fc+fd,yago,hit@3,0.55,0.5514797832430179,2399,0,author aggregate
+visual_genome,S,fc+fd,yago,hit@5,0.64,0.6423509795748228,2399,0,author aggregate
+visual_genome,S_links,fq,wikidata,hit@1,0.09,0.09087119633180492,2399,0,author aggregate
+visual_genome,S_links,fq,wikidata,hit@3,0.36,0.35556481867444767,2399,0,author aggregate
+visual_genome,S_links,fq,wikidata,hit@5,0.64,0.6360983743226344,2399,0,author aggregate
+visual_genome,S_links,fq,dbpedia,hit@1,0.08,0.08253438932888704,2399,0,author aggregate
+visual_genome,S_links,fq,dbpedia,hit@3,0.2,0.19674864526886202,2399,0,author aggregate
+visual_genome,S_links,fq,dbpedia,hit@5,0.31,0.31012922050854524,2399,0,author aggregate
+visual_genome,S_links,fq,yago,hit@1,0.26,0.263859941642351,2399,0,author aggregate
+visual_genome,S_links,fq,yago,hit@3,0.53,0.5289704043351396,2399,0,author aggregate
+visual_genome,S_links,fq,yago,hit@5,0.66,0.6640266777824093,2399,0,author aggregate
+visual_genome,S_links,fc,wikidata,hit@1,0.1,0.10129220508545227,2399,0,author aggregate
+visual_genome,S_links,fc,wikidata,hit@3,0.31,0.3067944977073781,2399,0,author aggregate
+visual_genome,S_links,fc,wikidata,hit@5,0.5,0.5027094622759483,2399,0,author aggregate
+visual_genome,S_links,fc,dbpedia,hit@1,0.11,0.10546060858691121,2399,0,author aggregate
+visual_genome,S_links,fc,dbpedia,hit@3,0.22,0.22342642767819926,2399,0,author aggregate
+visual_genome,S_links,fc,dbpedia,hit@5,0.33,0.3276365152146728,2399,0,author aggregate
+visual_genome,S_links,fc,yago,hit@1,0.27,0.27177990829512294,2399,0,author aggregate
+visual_genome,S_links,fc,yago,hit@3,0.54,0.5381408920383494,2399,0,author aggregate
+visual_genome,S_links,fc,yago,hit@5,0.68,0.681117132138391,2399,0,author aggregate
+visual_genome,S_links,fc+fd,wikidata,hit@1,0.31,0.3138807836598583,2399,0,author aggregate
+visual_genome,S_links,fc+fd,wikidata,hit@3,0.5,0.4989578991246353,2399,0,author aggregate
+visual_genome,S_links,fc+fd,wikidata,hit@5,0.62,0.6227594831179658,2399,0,author aggregate
+visual_genome,S_links,fc+fd,dbpedia,hit@1,0.22,0.22009170487703208,2399,0,author aggregate
+visual_genome,S_links,fc+fd,dbpedia,hit@3,0.31,0.30971238015839936,2399,0,author aggregate
+visual_genome,S_links,fc+fd,dbpedia,hit@5,0.38,0.3809920800333472,2399,0,author aggregate
+visual_genome,S_links,fc+fd,yago,hit@1,0.4,0.39891621508962066,2399,0,author aggregate
+visual_genome,S_links,fc+fd,yago,hit@3,0.59,0.5877448937057107,2399,0,author aggregate
+visual_genome,S_links,fc+fd,yago,hit@5,0.7,0.7019591496456857,2399,0,author aggregate
+visual_genome,L,fq,wikidata,hit@1,0.41,0.40850354314297627,2399,0,author aggregate
+visual_genome,L,fq,wikidata,hit@3,0.46,0.46436015006252607,2399,0,author aggregate
+visual_genome,L,fq,wikidata,hit@5,0.48,0.4785327219674865,2399,0,author aggregate
+visual_genome,L,fq,dbpedia,hit@1,0.37,0.36598582742809505,2399,0,author aggregate
+visual_genome,L,fq,dbpedia,hit@3,0.48,0.47978324301792413,2399,0,author aggregate
+visual_genome,L,fq,dbpedia,hit@5,0.49,0.4927052938724468,2399,0,author aggregate
+visual_genome,L,fq,yago,hit@1,0.36,0.35931638182576076,2399,0,author aggregate
+visual_genome,L,fq,yago,hit@3,0.44,0.43643184660275114,2399,0,author aggregate
+visual_genome,L,fq,yago,hit@5,0.47,0.47311379741558984,2399,0,author aggregate
+visual_genome,L,fc,wikidata,hit@1,0.45,0.4476865360566903,2399,0,author aggregate
+visual_genome,L,fc,wikidata,hit@3,0.52,0.5152146727803252,2399,0,author aggregate
+visual_genome,L,fc,wikidata,hit@5,0.54,0.5439766569403919,2399,0,author aggregate
+visual_genome,L,fc,dbpedia,hit@1,0.4,0.397665694039183,2399,0,author aggregate
+visual_genome,L,fc,dbpedia,hit@3,0.59,0.590662776156732,2399,0,author aggregate
+visual_genome,L,fc,dbpedia,hit@5,0.62,0.6240100041684035,2399,0,author aggregate
+visual_genome,L,fc,yago,hit@1,0.43,0.4322634431012922,2399,0,author aggregate
+visual_genome,L,fc,yago,hit@3,0.53,0.5302209253855773,2399,0,author aggregate
+visual_genome,L,fc,yago,hit@5,0.58,0.5760733639016257,2399,0,author aggregate
+visual_genome,L,fc+fd,wikidata,hit@1,0.29,0.29345560650270947,2399,0,author aggregate
+visual_genome,L,fc+fd,wikidata,hit@3,0.44,0.4389328887036265,2399,0,author aggregate
+visual_genome,L,fc+fd,wikidata,hit@5,0.52,0.5231346394330971,2399,0,author aggregate
+visual_genome,L,fc+fd,dbpedia,hit@1,0.51,0.507711546477699,2399,0,author aggregate
+visual_genome,L,fc+fd,dbpedia,hit@3,0.62,0.6152563568153397,2399,0,author aggregate
+visual_genome,L,fc+fd,dbpedia,hit@5,0.63,0.6290120883701542,2399,0,author aggregate
+visual_genome,L,fc+fd,yago,hit@1,0.42,0.4193413922467695,2399,0,author aggregate
+visual_genome,L,fc+fd,yago,hit@3,0.54,0.5377240516882034,2399,0,author aggregate
+visual_genome,L,fc+fd,yago,hit@5,0.59,0.5885785744060025,2399,0,author aggregate
+visual_genome,L_links,fq,wikidata,hit@1,0.08,0.08333333333333333,60,2339,author aggregate; incomplete coverage
+visual_genome,L_links,fq,wikidata,hit@3,0.43,0.43333333333333335,60,2339,author aggregate; incomplete coverage
+visual_genome,L_links,fq,wikidata,hit@5,0.68,0.6833333333333333,60,2339,author aggregate; incomplete coverage
+visual_genome,L_links,fq,dbpedia,hit@1,0.34,0.3389830508474576,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fq,dbpedia,hit@3,0.63,0.6271186440677966,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fq,dbpedia,hit@5,0.66,0.6610169491525424,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fq,yago,hit@1,0.25,0.2542372881355932,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fq,yago,hit@3,0.47,0.4745762711864407,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fq,yago,hit@5,0.68,0.6779661016949152,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc,wikidata,hit@1,0.05,0.05,60,2339,author aggregate; incomplete coverage
+visual_genome,L_links,fc,wikidata,hit@3,0.2,0.2,60,2339,author aggregate; incomplete coverage
+visual_genome,L_links,fc,wikidata,hit@5,0.35,0.35,60,2339,author aggregate; incomplete coverage
+visual_genome,L_links,fc,dbpedia,hit@1,0.24,0.23728813559322035,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc,dbpedia,hit@3,0.47,0.4745762711864407,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc,dbpedia,hit@5,0.54,0.5423728813559322,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc,yago,hit@1,0.19,0.1864406779661017,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc,yago,hit@3,0.37,0.3728813559322034,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc,yago,hit@5,0.56,0.559322033898305,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,wikidata,hit@1,0.24,0.23728813559322035,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,wikidata,hit@3,0.39,0.3898305084745763,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,wikidata,hit@5,0.58,0.576271186440678,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,dbpedia,hit@1,0.44,0.4406779661016949,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,dbpedia,hit@3,0.61,0.6101694915254238,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,dbpedia,hit@5,0.61,0.6101694915254238,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,yago,hit@1,0.39,0.3898305084745763,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,yago,hit@3,0.53,0.5254237288135594,59,2340,author aggregate; incomplete coverage
+visual_genome,L_links,fc+fd,yago,hit@5,0.61,0.6101694915254238,59,2340,author aggregate; incomplete coverage

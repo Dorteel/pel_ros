@@ -1,0 +1,32 @@
+{
+  "graph": "dbpedia",
+  "endpoint": "http://127.0.0.1:7012/",
+  "index_image": "adfreiburg/qlever@sha256:7d085a3e269664eaf5d123d59c1a7f88e0f34199d88b54b9e9a6f0335bdfb349",
+  "verified_inputs": [
+    {
+      "path": "dbpedia/2022-12-dice/dbpedia-snapshot-2022-12.ttl.zst",
+      "url": "https://files.dice-research.org/datasets/WHALE/IEEE_Big_Data/dbpedia/dbpedia-snapshot-2022-12.ttl.zst",
+      "bytes": 12718485955,
+      "sha256": "f0c0ccaf44f67f3f5edc42a95587b42b118246c76a6c85a217ac5ba425ab8dbd"
+    }
+  ],
+  "snapshot_version": "DBpedia 2022-12 (DICE archived Turtle) (IRI syntax repaired)",
+  "indexed_triples": 1151687719,
+  "excluded_inputs": [],
+  "scope": "DICE archived Turtle snapshot, not verified identical to the current public endpoint; forbidden IRIREF ASCII bytes percent-encoded, all repairs recorded; not byte-identical to original dump",
+  "query_style": "historical query families, explicit RDF/RDFS prefixes; frozen current/archived KG snapshot",
+  "iri_repair": {
+    "policy": "Percent-encode forbidden raw IRIREF ASCII bytes within angle-bracket IRI terms only; preserve literals, valid Unicode escapes, original compressed archive and every input line. No filtering.",
+    "source": "results/20270102-paper-comparison/provenance/dbpedia_iri_repair.cpp",
+    "source_sha256": "fdf09cc0c7c15623543e0657a710b23edc5e2b3b8883d340c2b4b541864147ff",
+    "binary_sha256": "4af361e94ad2fbb3c91f7a6fadb151d1ec5034fa6b02bcf6cf9edf9451c530a6",
+    "audit": "results/20270102-paper-comparison/provenance/iri-repairs.tsv.gz",
+    "audit_sha256": "a0b08386413808d31eb9852c50cebd97bce24b1c9a229b7839f4fc5235520262",
+    "audit_format": "Line number, original and repaired IRI as UTF-8 bytes encoded in hexadecimal",
+    "input_lines": 1189787585,
+    "output_lines": 1189787585,
+    "repaired_lines": 114470,
+    "repaired_iri_occurrences": 163646,
+    "audit_compression": "gzip (audit_sha256 is for the uncompressed TSV)"
+  }
+}

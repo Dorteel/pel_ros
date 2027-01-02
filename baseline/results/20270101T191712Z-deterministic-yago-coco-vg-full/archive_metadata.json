@@ -1,0 +1,16 @@
+{
+  "graph": "yago",
+  "run": "20270101T191712Z-deterministic-yago-coco-vg-full",
+  "rankings": 29748,
+  "successful_query_records": 22566,
+  "archive_sha256": "0f6ae1d768b0d5a32a212de7e7e87df74ec226e3ce3049591a1ac7bc11bbd820",
+  "archive_bytes": 9779985,
+  "removed_header_counts": {
+    "connection": 22566,
+    "transfer-encoding": 22566,
+    "access-control-allow-origin": 22566,
+    "access-control-allow-headers": 22566,
+    "access-control-allow-methods": 22566
+  },
+  "archived_failed_attempt_count": 0
+}

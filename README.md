@@ -1,5 +1,7 @@
 # Perceived-Entity Linking research
 
+**January 2027 revised evaluation:** [clean baseline and complete results](baseline/README.md) ([tables and recorded runs](baseline/results/README.md)). All 89,244 planned rankings are present. This fresh evaluation is separate from the historical reproduction described below.
+
 Reproduction of Adamik et al., *Advancing Robotic Perception with Perceived-Entity
 Linking* ([paper](https://romana.pernisch.ch/assets/pdf/2024_ISWC_Adamik_PEL.pdf),
 ISWC 2024). English detector labels are expanded through WordNet, retrieved from

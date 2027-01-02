@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PEL · Experiment monitor</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="logo">PEL</div><div><h1>Experiment monitor</h1><p>Perceived-entity linking</p></div></div>
+    <div class="connection"><span id="connection-dot" class="dot"></span><span id="connection">Connecting…</span></div>
+  </header>
+  <main>
+    <section class="panel setup" id="setup-panel" hidden>
+      <div class="section-heading"><div><p class="eyebrow">KNOWLEDGE GRAPH SETUP</p><h3>Downloads &amp; local indexes</h3></div><span class="subtle">Live status</span></div>
+      <div id="setup-cards" class="setup-cards"></div>
+    </section>
+    <div class="toolbar"><div><label for="run-select">RUN</label><select id="run-select" aria-label="Select experiment run"><option>No runs yet</option></select></div><div id="status" class="badge idle">Waiting</div></div>
+    <div id="notice" role="status" class="notice">Waiting for an experiment to create its first run.</div>
+    <div id="dashboard" hidden>
+      <section class="panel overview">
+        <div class="section-heading"><div><p class="eyebrow">ACQUISITION PROGRESS</p><h2><span id="percent">0.0%</span> <small id="processed">0 / 0</small></h2></div><span id="mode" class="mode"></span></div>
+        <div class="progress-track" role="progressbar" aria-label="Processed rankings" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress"><div class="success-bar" id="success-bar"></div><div class="failure-bar" id="failure-bar"></div></div>
+        <div class="metrics"><div><span>Successful</span><strong id="completed">0</strong></div><div><span>Failed</span><strong id="failed" class="danger">0</strong></div><div><span>Pending</span><strong id="pending">0</strong></div><div><span>Elapsed</span><strong id="elapsed">—</strong></div><div><span>Recorded queries</span><strong id="queries">—</strong></div></div>
+      </section>
+      <div class="two-columns">
+        <section class="panel active"><div class="section-heading"><h3>Current condition</h3><span id="current-state" class="subtle">No active condition</span></div><p id="active-label" class="active-label">—</p><dl class="active-grid"><div><dt>Dataset</dt><dd id="active-dataset">—</dd></div><div><dt>Knowledge graph</dt><dd id="active-graph">—</dd></div><div><dt>Condition</dt><dd id="active-condition">—</dd></div><div><dt>Entry</dt><dd id="active-entry">—</dd></div></dl><p id="updated" class="subtle timestamp"></p></section>
+        <section class="panel coverage"><div class="section-heading"><h3>Dataset × knowledge graph</h3><span class="subtle">Processed / planned</span></div><div id="groups" class="group-list"></div></section>
+      </div>
+      <section class="panel rankings"><div class="section-heading"><div><h3>Recent rankings</h3><p class="subtle">Select a record to inspect its ordered candidates.</p></div><span class="subtle">Newest first</span></div><div class="rank-columns"><div id="ranking-list" class="ranking-list"></div><div id="ranking-detail" class="ranking-detail"><p class="subtle">No ranking has been saved yet.</p></div></div></section>
+    </div>
+    <footer><span>Read-only · local machine · refreshes every 2 seconds</span><span>Rankings are not evaluated metrics.</span></footer>
+  </main>
+</body>
+</html>

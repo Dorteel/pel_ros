@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
-from algorithm.conditions import (
+from experiment.conditions import (
     CONDITIONS,
     CandidateSelection,
     CandidateSelectionAndDisambiguation,
@@ -60,6 +60,12 @@ class FixtureGraph:
             Candidate("urn:right", name, 2),
             Candidate("urn:other", name, 9),
         ]
+
+    def retrieve_many(self, query, names, limit):
+        return [candidate for name in names for candidate in self.retrieve(query, name, limit)]
+
+    def class_labels_many(self, iris, limit):
+        return {iri: self.class_labels(iri, limit) for iri in iris}
 
     def class_labels(self, iri, limit):
         self.class_calls.append((iri, limit))

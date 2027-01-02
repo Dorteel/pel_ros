@@ -1,0 +1,16 @@
+{
+  "graph": "dbpedia",
+  "run": "20270101T200748Z-deterministic-dbpedia-coco-vg-full",
+  "rankings": 29748,
+  "successful_query_records": 22238,
+  "archive_sha256": "ec67cff7aca5957831026bf72b806be1fdd774d627fa80cda9340ba3e3c983f4",
+  "archive_bytes": 9539470,
+  "removed_header_counts": {
+    "connection": 22238,
+    "transfer-encoding": 22238,
+    "access-control-allow-origin": 22238,
+    "access-control-allow-headers": 22238,
+    "access-control-allow-methods": 22238
+  },
+  "archived_failed_attempt_count": 0
+}

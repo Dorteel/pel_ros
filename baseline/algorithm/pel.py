@@ -45,11 +45,8 @@ class PerceivedEntityLinker:
 
     def select_candidates(self, label: str, query) -> list[Candidate]:
         """Algorithm 1: retrieve, pool and deduplicate candidates."""
-        candidates = []
-        for name in self.select_names(label):
-            candidates.extend(
-                self.query_candidates(name, query)
-            )
+        names = self.select_names(label)
+        candidates = self.graph.retrieve_many(query, names, self.retrieval_limit)
 
         # In link-count conditions, pool the retrieved lists by numeric link count.
         if query.count_links:
@@ -67,17 +64,19 @@ class PerceivedEntityLinker:
 
         return unique_candidates
 
-
     def disambiguate(
         self, label: str, candidates: list[Candidate]
     ) -> list[Candidate]:
         """Algorithm 2: rank given candidates by class similarity."""
         wordnet = self._get_wordnet()
         label_synsets = wordnet.synsets(label)
+        class_labels_by_entity = self.graph.class_labels_many(
+            [candidate.iri for candidate in candidates], self.class_limit
+        )
         scored_candidates = []
 
         for candidate in candidates:
-            class_labels = self.graph.class_labels(candidate.iri, self.class_limit)
+            class_labels = class_labels_by_entity[candidate.iri]
             highest_similarity = 0.0
 
             for class_label in class_labels:

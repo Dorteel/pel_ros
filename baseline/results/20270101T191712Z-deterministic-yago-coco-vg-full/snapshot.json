@@ -1,0 +1,73 @@
+{
+  "graph": "yago",
+  "endpoint": "http://127.0.0.1:7013/",
+  "index_image": "adfreiburg/qlever@sha256:7d085a3e269664eaf5d123d59c1a7f88e0f34199d88b54b9e9a6f0335bdfb349",
+  "verified_inputs": [
+    {
+      "path": "yago/4.6/yago-4.6-schema.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-schema.zip",
+      "bytes": 19471,
+      "sha256": "01a4f4fd80a04ce38375163993644e8370da3b6761b3e8cc703be97cc5a3d07a"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-taxonomy.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-taxonomy.zip",
+      "bytes": 41519942,
+      "sha256": "6cc9f409ee96208dbba79d571e0471b69efc73d0f2384c3250e8b27942a95278"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-facts.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-facts.zip",
+      "bytes": 829349027,
+      "sha256": "f9b57f355f0b1f8bf5b968ac20f33778fce2b521c675c5a7d28f0afd4f1c14b1"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-labels.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-labels.zip",
+      "bytes": 2188238999,
+      "sha256": "aa189157fd48892a4b63d3063a838be03c09de65fe320374d774252bbee1774e"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-beyond-wikipedia.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-beyond-wikipedia.zip",
+      "bytes": 2535563171,
+      "sha256": "783e39eb3b2bee6ede00beec11a00d8ec632e9f2242b960f20579336f3e59180"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-beyond-wikipedia-labels.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-beyond-wikipedia-labels.zip",
+      "bytes": 3507195426,
+      "sha256": "474c20b402d204cbd854318dee70f52d4a1b9f60a8321faef50ac56d2723ec81"
+    }
+  ],
+  "snapshot_version": "YAGO 4.6",
+  "indexed_triples": 972502328,
+  "excluded_inputs": [
+    {
+      "path": "yago/4.6/yago-4.6-taxonomy-log.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-taxonomy-log.zip",
+      "bytes": 155673,
+      "sha256": "bbcdf526fc04fda3d3fbe13ce630eb027b444dc61aebbb89da0947e098b39ef9"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-range-log.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-range-log.zip",
+      "bytes": 57694789,
+      "sha256": "977b3cb8b96b32ba86fe8790a6c9b768856373609e121524ab06f635094cd37f"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-meta.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-meta.zip",
+      "bytes": 106018818,
+      "sha256": "d551720dc88efa941378d0edf374e8308db62f0d87b2bf235d92dc202591c964"
+    },
+    {
+      "path": "yago/4.6/yago-4.6-fact-log.zip",
+      "url": "https://yago-knowledge.org/data/yago4.6/yago-4.6-fact-log.zip",
+      "bytes": 413825430,
+      "sha256": "7af4fc24c467d6ff38b2a88ca1fdce139ecd5b6a1f3f006ba3d89bb40f21931c"
+    }
+  ],
+  "scope": "Published schema, taxonomy, English Wikipedia and beyond-Wikipedia facts/labels; no RDF-star meta or rejected-fact logs",
+  "query_style": "historical query families, explicit RDF/RDFS prefixes; frozen current/archived KG snapshot"
+}

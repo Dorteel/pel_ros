@@ -35,7 +35,13 @@ class QueryStore:
         if hashlib.sha256(body).hexdigest() != record["body_sha256"]:
             raise QueryFailure("Recorded response digest does not match.")
         if record["status"] != 200:
-            raise QueryFailure(f"Recorded request failed: {record['status']}")
+            retry_after = record.get("response_headers", {}).get("retry-after")
+            raise QueryFailure(
+                f"Recorded request failed: {record['status']}; Retry-After: {retry_after}"
+            )
+        headers = record.get("response_headers", {})
+        if "x-sparql-maxrows" in headers or headers.get("x-sql-state") == "S1TAT":
+            raise QueryFailure("Endpoint reported partial SPARQL results.")
         try:
             result = json.loads(body)
             if not isinstance(result["results"]["bindings"], list):
@@ -44,13 +50,14 @@ class QueryStore:
             raise QueryFailure("Invalid SPARQL JSON response.") from error
         return result
 
-    def write(self, endpoint: str, query: str, status, body: bytes):
+    def write(self, endpoint: str, query: str, status, body: bytes, headers=None):
         self.directory.mkdir(parents=True, exist_ok=True)
         record = {
             "endpoint": endpoint,
             "query": query,
             "retrieved_at": datetime.now(timezone.utc).isoformat(),
             "status": status,
+            "response_headers": {key.lower(): value for key, value in (headers or {}).items()},
             "body_sha256": hashlib.sha256(body).hexdigest(),
             "body_base64": base64.b64encode(body).decode("ascii"),
         }
@@ -96,24 +103,30 @@ class LiveRecordingClient:
                 time.sleep(wait_seconds)
         self.last_request[endpoint] = time.monotonic()
 
-        # GET matches the historical client; the run chooses its graph endpoint.
+        # Small queries use GET; longer batched queries use standard SPARQL POST.
         separator = "&" if "?" in endpoint else "?"
-        url = endpoint + separator + urlencode({"query": query})
-        request = Request(
-            url,
-            headers={
-                "Accept": "application/sparql-results+json",
-                "User-Agent": self.user_agent,
-            },
-        )
+        encoded_query = urlencode({"query": query})
+        url = endpoint + separator + encoded_query
+        headers = {
+            "Accept": "application/sparql-results+json",
+            "User-Agent": self.user_agent,
+        }
+        if len(url) > 1800:
+            headers["Content-Type"] = "application/x-www-form-urlencoded"
+            request = Request(endpoint, data=encoded_query.encode(), headers=headers)
+        else:
+            request = Request(url, headers=headers)
 
         try:
             with urlopen(request, timeout=self.timeout_seconds) as response:
                 self.store.write(
-                    endpoint, query, response.status, response.read()
+                    endpoint, query, response.status, response.read(),
+                    headers=response.headers,
                 )
         except HTTPError as error:
-            self.store.write(endpoint, query, error.code, error.read())
+            self.store.write(
+                endpoint, query, error.code, error.read(), headers=error.headers
+            )
             # No retry loop: an outage or throttling makes acquisition incomplete.
             retry_after = error.headers.get("Retry-After")
             raise QueryFailure(

@@ -1,0 +1,136 @@
+{
+  "mode": "live",
+  "acquisition": "local_snapshot",
+  "local_snapshot": {
+    "graph": "dbpedia",
+    "endpoint": "http://127.0.0.1:7012/",
+    "index_image": "adfreiburg/qlever@sha256:7d085a3e269664eaf5d123d59c1a7f88e0f34199d88b54b9e9a6f0335bdfb349",
+    "verified_inputs": [
+      {
+        "path": "dbpedia/2022-12-dice/dbpedia-snapshot-2022-12.ttl.zst",
+        "url": "https://files.dice-research.org/datasets/WHALE/IEEE_Big_Data/dbpedia/dbpedia-snapshot-2022-12.ttl.zst",
+        "bytes": 12718485955,
+        "sha256": "f0c0ccaf44f67f3f5edc42a95587b42b118246c76a6c85a217ac5ba425ab8dbd"
+      }
+    ],
+    "snapshot_version": "DBpedia 2022-12 (DICE archived Turtle) (IRI syntax repaired)",
+    "indexed_triples": 1151687719,
+    "excluded_inputs": [],
+    "scope": "DICE archived Turtle snapshot, not verified identical to the current public endpoint; forbidden IRIREF ASCII bytes percent-encoded, all repairs recorded; not byte-identical to original dump",
+    "query_style": "historical query families, explicit RDF/RDFS prefixes; frozen current/archived KG snapshot",
+    "iri_repair": {
+      "policy": "Percent-encode forbidden raw IRIREF ASCII bytes within angle-bracket IRI terms only; preserve literals, valid Unicode escapes, original compressed archive and every input line. No filtering.",
+      "source": "results/20270102-paper-comparison/provenance/dbpedia_iri_repair.cpp",
+      "source_sha256": "fdf09cc0c7c15623543e0657a710b23edc5e2b3b8883d340c2b4b541864147ff",
+      "binary_sha256": "4af361e94ad2fbb3c91f7a6fadb151d1ec5034fa6b02bcf6cf9edf9451c530a6",
+      "audit": "results/20270102-paper-comparison/provenance/iri-repairs.tsv.gz",
+      "audit_sha256": "a0b08386413808d31eb9852c50cebd97bce24b1c9a229b7839f4fc5235520262",
+      "audit_format": "Line number, original and repaired IRI as UTF-8 bytes encoded in hexadecimal",
+      "input_lines": 1189787585,
+      "output_lines": 1189787585,
+      "repaired_lines": 114470,
+      "repaired_iri_occurrences": 163646,
+      "audit_compression": "gzip (audit_sha256 is for the uncompressed TSV)"
+    }
+  },
+  "continue_on_query_failure": true,
+  "query_style": "historical",
+  "recordings": "queries",
+  "graphs": [
+    {
+      "name": "dbpedia",
+      "endpoint": "http://127.0.0.1:7012/",
+      "query_style": "historical",
+      "class_batch_size": 25,
+      "label_candidate_batch_size": 5,
+      "label_candidate_syntax": "historical_grouped_subqueries_explicit_prefixes",
+      "parent_selection": "instance_first_min_english_label"
+    }
+  ],
+  "conditions": [
+    "S|fq",
+    "S|fc",
+    "S|fc+fd",
+    "S_links|fq",
+    "S_links|fc",
+    "S_links|fc+fd",
+    "L|fq",
+    "L|fc",
+    "L|fc+fd",
+    "L_links|fq",
+    "L_links|fc",
+    "L_links|fc+fd"
+  ],
+  "linker_settings": {
+    "name_limit": 5,
+    "retrieval_limit": 5,
+    "class_limit": 1
+  },
+  "planned_rankings": 29748,
+  "python_version": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "nltk_version": "3.8.1",
+  "wordnet_corpus": "wordnet31",
+  "source_sha256": {
+    "algorithm/__init__.py": "0b595ae293876486c6710b7042528d156e4d92b0f8078fb2d310459a8064fc85",
+    "algorithm/knowledge_graph.py": "6c8e981f73bf2d8866a4f46afa34e68b16f8c6881a53292eec067f96d8804cee",
+    "algorithm/pel.py": "3be8d53f1d88d3a52010b13663b696782482fe3b2e34788d509694b5d99b6e14",
+    "algorithm/queries.py": "b7a4080268119239c7d44ff527963931199ef02f03e5eb84fcee505d9027e67c",
+    "algorithm/query_client.py": "e515afe84f632fb9e9ada9e43eefcb5497a828ee42eacc96b53ff0cd5f8a16c4",
+    "algorithm/wordnet.py": "1d9d32d2b8ca9a69a1f867f692aeb80b7f64f259013a1b9e34a45933b0acd830",
+    "experiment/__init__.py": "5fe4dc3bc56809cbac8b2d1ed71fbb212cfc3ea3495839cb8aed471b3d7ba578",
+    "experiment/checkpoint.py": "9ec41c5be4a7ea5b18f45b4e0d31064e0f3026ac1e5dec147b8b01db85bcb4d0",
+    "experiment/conditions.py": "71a8608645b75199c2194897809f4f51ab0c0cf65763a274f6ba3fa0c92cb66d",
+    "experiment/dashboard.py": "ee0e92487563e8dadd5769e9aa0c583275f6c1c1120ba9afd2106badce360267",
+    "experiment/dataset.py": "801a8e70fbd31c529b211033050215721d5924e62b448f1e1d635c02512a197e",
+    "experiment/experiment.py": "6ef017052981a3e90d6cde0f054ad6da7e38b18c5b44ba2827eb1a5f24981101",
+    "experiment/graph_configuration.py": "24a79ad78b6a19a1ba8f9c5593382694b66f21db29cd7cc3d00e490fdc4a0602",
+    "experiment/historical_queries.py": "c6e714e5af2e30af1e31b51b4e642b130363669bb307839bd2b7da8dca33b54d",
+    "experiment/request_client.py": "6b1eec0a939ebd819dcacc88aa36a1eaf5f32dffeca471fd5ff494a6f5a9e831",
+    "experiment/run_store.py": "869416ed936313ef5e9f1680b7662dfe2779e2734cc2e9d542254730a51955ff"
+  },
+  "request_settings": {
+    "user_agent": "PEL-local-snapshot/1.0",
+    "interval_seconds": 0.0,
+    "timeout_seconds": 120.0,
+    "max_attempts": 3,
+    "retry_delay_seconds": 2
+  },
+  "datasets": [
+    {
+      "name": "coco",
+      "source_commit": "b57cba56cec75a7f2416ee9e4a91fa3170c38821",
+      "source_path": "data/mscoco-groundtruth.csv",
+      "sha256": "198970f8ac1e0298c0eaa276d57a1b10230a8603fc2d1c5a79578d3bd1e48ec6",
+      "total_entries": 80,
+      "selected_entries": 80,
+      "snapshot": "datasets/coco.json"
+    },
+    {
+      "name": "visual_genome",
+      "source_commit": "b57cba56cec75a7f2416ee9e4a91fa3170c38821",
+      "source_path": "data/vg_wd_yago_dbpedia_name.csv",
+      "sha256": "92747cf96c618952aba6776b1b07b46b996c9b557e839ac1e33f44242047cb2c",
+      "total_entries": 2399,
+      "selected_entries": 2399,
+      "snapshot": "datasets/visual_genome.json"
+    }
+  ],
+  "started_at": "2027-01-01T20:07:51.715051+00:00",
+  "status": "complete",
+  "completed_rankings": 29748,
+  "failed_rankings": 0,
+  "finished_at": "2027-01-01T20:23:53.772893+00:00",
+  "publication_export": {
+    "original_manifest_sha256": "3f7a9b38bf42c9c5a9769377e6ca4ab8512e049ef6b182e7a0f2c161bd8eda92",
+    "response_headers_retained": [
+      "content-type",
+      "retry-after",
+      "x-sparql-maxrows",
+      "x-sql-state"
+    ],
+    "response_bodies": "Byte-exact successful response bodies; original digest retained",
+    "private_transport_metadata": "Omitted (including client address, cookie and request identifiers)",
+    "failed_attempt_bodies": "Omitted; request status and timing retained in queries/timings.jsonl",
+    "source_run": "Unmodified original retained locally"
+  }
+}

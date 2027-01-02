@@ -1,0 +1,3 @@
+# Intermediate comparison and local orchestration state; final evaluated runs are tracked.
+*-preview/
+paper-comparison-status-*.json

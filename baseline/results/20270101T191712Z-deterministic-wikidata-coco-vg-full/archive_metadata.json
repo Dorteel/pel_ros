@@ -1,0 +1,29 @@
+{
+  "graph": "wikidata",
+  "run": "20270101T191712Z-deterministic-wikidata-coco-vg-full",
+  "rankings": 29748,
+  "successful_query_records": 24729,
+  "archive_sha256": "df644dce01370a4ea400a941bab4bb4cce53144617839af000da6430d1e66b68",
+  "archive_bytes": 10850822,
+  "removed_header_counts": {
+    "date": 24729,
+    "server": 24729,
+    "age": 24729,
+    "accept-ranges": 21978,
+    "vary": 21978,
+    "x-cache": 24729,
+    "x-cache-status": 24729,
+    "strict-transport-security": 24729,
+    "report-to": 24729,
+    "nel": 24729,
+    "x-client-ip": 24729,
+    "set-cookie": 24729,
+    "content-length": 21112,
+    "x-request-id": 24729,
+    "x-analytics": 24729,
+    "server-timing": 24729,
+    "connection": 24729,
+    "transfer-encoding": 3617
+  },
+  "archived_failed_attempt_count": 2
+}
